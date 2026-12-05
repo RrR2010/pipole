@@ -4,4 +4,5 @@
 - Status: accepted
 - Decision: Pipolê follows a child and a cartoon puppy. They play together, and the viewer is invited into the action occasionally. The invitation can vary from episode to episode.
 - Applies to the [channel vision](../../README.md), [pilot master plan](../../docs/master-plan.md), and future character briefs.
-- Open creative choices: names, personalities, setting, and whether the puppy uses spoken dialogue, a nonverbal vocabulary, or both. Story, visual, and sound directors develop the proposal when commissioned.
+- Performance: the puppy uses gaze, posture, movement, and canine sounds without spoken dialogue.
+- Open creative choices: names, personalities, the recurring setting, and the puppy's full range of gestures. Story, visual, and sound directors develop them through commissioned scenes.

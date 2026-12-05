@@ -1,0 +1,21 @@
+# Scene 010 · Shadow discovery
+
+Scope: prototype-001/sc-010. Working premise: the puppy notices that its shadow follows its movement, and the child makes space for the viewer to notice the same thing. Timing, framing, movement and audio are subject to the director handoffs.
+
+Review criteria: make it clear who notices what, show an action and its result in a legible frame, and give the puppy a purposeful reaction without spoken dialogue. Keep the scene renderable with simple proxies and editable timing. Record any placeholder or untested production step.
+
+## Accepted animatic design
+
+Working title: **A sombra pulou?** One fixed shot gives the puppy and its full ground shadow space to move together. The child stays beside the action. The puppy notices the shadow, makes a sideways test, hops after the viewer has a chance to guess, then play-bows and wags at the shadow.
+
+| Cut time | Event |
+| --- | --- |
+| 0–5 s | Establish the duo and the shadow. The puppy enters the clear patch and looks down. |
+| 5.8–7.5 s | ln-010 — “Olha a sua sombra!” |
+| 8.1 s | Sideways test settles into contact. Hold long enough to compare body and shadow. |
+| 11.2–13.0 s | ln-020 — “Será que ela pula junto?” |
+| 13.0–14.5 s | Hold for the viewer. |
+| 14.5–15.25 s | The puppy hops once and lands. Keep its shadow in frame. |
+| 16–20 s | Play bow and wag. End on the puppy's reaction. |
+
+The picture follows the hop from the accepted story handoff. The animatic uses timed PT-BR text and scratch effects with no music. Review the picture once muted for the visual test. Later speech and music may be tested against the approved timing.

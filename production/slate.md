@@ -4,8 +4,8 @@ The business director maintains this slate. Review the [operating model](../docs
 
 | Item | Owner | State | Next action |
 | --- | --- | --- | --- |
-| Studio foundation | Business director | In review | Present authority, director charters, workflow, and records to Richard. |
-| prototype-001 | Business director | Planned | After foundation review, commission directors to propose a single scene and its evaluation criteria. |
+| Studio foundation | Business director | Accepted | Apply the studio workflow to the prototype and record what needs adjustment. |
+| [prototype-001](../episodes/prototype-001/tasks.md) | Business director | In review | Review the 20-second animatic with Richard. |
 | ep-001 | Business director | Planned | Define the full pilot scope after reviewing prototype-001. |
 
 The first prototype package will record lessons about story, direction, handoffs, and production time before the pilot is commissioned. See the [cast decision](decisions/001-recurring-duo.md) for the confirmed character premise.

@@ -36,4 +36,4 @@ The general plan sets the pilot scope and acceptance criteria. The plans below t
 
 ## Cast direction
 
-The recurring duo is a child and a cartoon puppy. Preserve the puppy's recognizable canine features and give both characters readable expressions and reactions. Character names, the puppy's speech or nonverbal vocabulary, the recurring setting, and the pilot story remain open for creative direction. The story and sound directors propose the interaction together, then the visual director tests how it reads in staging.
+The recurring duo is a child and a cartoon puppy. Preserve the puppy's recognizable canine features and give both characters readable expressions and reactions. The puppy communicates through gaze, posture, movement, and canine sounds. Character names, the recurring setting, and the full pilot story remain open for creative direction. The story and sound directors propose the interaction together, then the visual director tests how it reads in staging.

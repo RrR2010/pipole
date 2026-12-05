@@ -4,7 +4,7 @@ Pipolê is an educational 3D animated channel in Brazilian Portuguese for presch
 
 ## The episode
 
-A child and a puppy make up the recurring duo. They play and express themselves together. One notices something interesting, and they make a guess, try something, and discover what happens. Either character can lead the discovery. They occasionally invite the child to guess, point, count, or say a word, then give the child a moment to respond. The amount and timing of participation can be refined episode by episode.
+A child and a puppy make up the recurring duo. They play together. The child can speak and the puppy expresses itself with body language and natural canine sounds. One notices something interesting, and they make a guess, try something, and discover what happens. Either character can lead the discovery. They occasionally invite the child to guess, point, count, or say a word, then give the child a moment to respond. The amount and timing of participation can be refined episode by episode.
 
 Episodes run about 1 to 2½ minutes. Each episode focuses on one idea the child can see or hear in the story, such as an everyday phenomenon, a word, a number, or a color. A short sung phrase can reinforce the discovery when it fits the scene.
 
