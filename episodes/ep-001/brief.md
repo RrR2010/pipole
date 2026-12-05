@@ -1,17 +1,17 @@
 # Episode 001 · O cachorro gigante
 
-Richard approved the flashlight story and gave the episode room to run beyond one minute. The camera animatic tests a 66-second cut. Reuse the locked boy and puppy proxies from prototype 001. The boy operates the flashlight and the puppy performs through gaze, posture, and gesture. The dog goes from alarm to curiosity and finally greets its own giant shadow.
+Richard approved the flashlight story and gave the episode room to run beyond one minute. The first camera test ran 66 seconds. Richard asked for shorter holds, walking in place of jumps, purposeful interaction with the flashlight, and clearer flashlight and tail silhouettes. The second cut runs 47 seconds. The [performance script](performance-script.md) governs shot timing, dialogue, expressions, and sound cues.
 
 | Time | Shot | What the viewer should see |
 | --- | --- | --- |
-| 0–7 s | Wide setup | Boy, flashlight, puppy, and wall. Switch on the light before the puppy crosses into the beam. |
-| 7–17 s | Low three-quarter reveal | Keep the puppy in the lower left and let the tall silhouette fill the opposite side. Hold through the raised ears. |
-| 17–28 s | Side master | Show flashlight, puppy, and wall together as the puppy hops away from the light. The silhouette shrinks. |
-| 28–40 s | Reverse reaction | Move in on the puppy. The boy gives the invitation. Allow time for the puppy to decide to try again. |
-| 40–55 s | Return to the side master | Repeat the earlier composition as the puppy gets closer to the light. The shadow grows in the same view. |
-| 55–66 s | Shared two-subject frame | Keep the raised paw and its projected echo in the picture for the greeting. |
+| 0–5 s | Wide setup | Boy, flashlight, puppy, and wall. A brief insert shows the boy reaching for the switch. The puppy walks into the beam. |
+| 5–12 s | Low three-quarter reveal | The tall silhouette fills the wall. The puppy looks up and startles. |
+| 12–20 s | Side master | The puppy walks away from the light. The silhouette shrinks. |
+| 20–28 s | Reverse reaction | The boy asks his question. The puppy considers the invitation. |
+| 28–38 s | Return to the side master | The puppy walks closer to the light. The shadow grows in the same composition. |
+| 38–47 s | Shared two-subject frame | The puppy waves a paw, with the projected gesture in the same frame. |
 
-Use the same side camera for the two size changes so viewers can compare positions directly. The wall and spotlight generate the projected silhouette in Blender. Dialogue appears as temporary captions. The animatic uses rough movement and a low sample count to test camera placement before final shot work.
+The wall and spotlight generate the projected silhouette in Blender. Dialogue appears as temporary captions. The 6 fps review uses proxy facial animation and temporary models.
 
 ## Rebuild
 
@@ -20,7 +20,7 @@ From the repository root on Linux, use Blender 4.3 and FFmpeg with libass. Choos
 ```bash
 out=/tmp/pipole-ep001-camera
 blender -b -P episodes/ep-001/build_camera_animatic.py -- "$out"
-blender -b "$out/camera_animatic.blend" -s 1 -e 1581 -j 4 -a
+blender -b "$out/camera_animatic.blend" -s 1 -e 1125 -j 4 -a
 ffmpeg -framerate 6 -pattern_type glob -i "$out/frame_*.png" \
   -vf "subtitles=episodes/ep-001/scratch_dialogue.srt" \
   -c:v libx264 -pix_fmt yuv420p "$out/camera_animatic.mp4"

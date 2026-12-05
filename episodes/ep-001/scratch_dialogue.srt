@@ -1,7 +1,7 @@
 1
-00:00:22,000 --> 00:00:24,300
-Olha só. Ele ficou menor!
+00:00:16,000 --> 00:00:18,200
+Olha! Sua sombra ficou menor.
 
 2
-00:00:31,000 --> 00:00:34,300
-E se você chegar mais pertinho da luz?
+00:00:22,100 --> 00:00:25,300
+E se você chegar mais perto da luz?
