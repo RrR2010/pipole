@@ -12,12 +12,13 @@ docs/
 production/
   slate.md                       Backlog, current commission, owner, next decisions
   decisions/                     Studio, series, or cross-episode decisions
+assets/
+  catalog.md                     Reusable 3D assets and current source references
+  characters/
+  environments/
+  props/
 library/
-  catalog.md                     Accepted reusable assets and source references
-  characters/<character-id>/
-  environments/<environment-id>/
-  props/<asset-id>/
-  audio/<asset-id>/
+  audio/<asset-id>/               Reusable audio references
 episodes/
   <episode-id>/
     brief.md                     Scope, intent, budget, and delivery criteria
@@ -88,3 +89,5 @@ Include package ID and revision, latest integrated preview, next gate, open bloc
 - For release, exact cut, master and caption versions, quality review, Richard's decision, and published URL when available
 
 An episode may create assets locally. Promote an asset to the shared catalog through its discipline director, after checking reuse, compatibility, and rights. Episodes pin the accepted version they used so a later catalog update leaves existing cuts reproducible.
+
+For cross-chat Blender work, see the [modeling handoff](modeling-handoffs.md).
