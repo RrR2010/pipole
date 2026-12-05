@@ -8,4 +8,6 @@ The business director maintains this slate. Review the [operating model](../docs
 | [prototype-001](../episodes/prototype-001/tasks.md) | Business director | Approach validated | Review the v004 boy design refinement. |
 | [ep-001](../episodes/ep-001/brief.md) | Business director | Yard and prop study | The yard assets are approved. Use the [scene and model records](../episodes/ep-001/manifest.md) for V3 shot assembly. |
 
+The [recurring locations and color decision](decisions/002-recurring-locations-and-color.md) governs backyard and playroom look development. The pilot shadow scene remains on its existing staging source.
+
 The first prototype package will record lessons about story, direction, handoffs, and production time before the pilot is commissioned. See the [cast decision](decisions/001-recurring-duo.md) for the confirmed character premise.

@@ -17,6 +17,8 @@ The general plan sets the pilot scope and acceptance criteria. The plans below t
 
 ## Visual direction
 
+Follow the [series visual guide](studio/visual-guide.md): build vivid color through materials and lighting, keep detail readable, and use the backyard and playroom for distinct kinds of stories. The one-setting pilot scope remains unchanged.
+
 - Design two recognizable silhouettes and expressive reactions that read on a small screen. Give the characters enough range to look, point, handle a prop, and react together.
 - Design one reusable setting with clear framing and enough room for the action. Keep the object and outcome legible in the discovery shot.
 - Deliver concept references, a shot list or storyboard, and an asset list that links each requested action to its scene. Modeling briefs specify proportions, expressions, rig requirements, and Blender deliverables.
