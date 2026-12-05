@@ -26,9 +26,7 @@ class Cue:
 
 
 CUES = (
-    Cue(2.50, 0.075, 0.065, 145.0, 0.52),  # sfx-010: first setup paw
-    Cue(3.20, 0.070, 0.052, 155.0, 0.58),  # sfx-020: second setup paw
-    Cue(8.10, 0.085, 0.082, 130.0, 0.50),  # sfx-030: side step
+    Cue(194 / 24, 0.085, 0.082, 130.0, 0.50),  # sfx-030: side step
     Cue(15.25, 0.100, 0.096, 110.0, 0.54),  # sfx-040: hop landing
     Cue(17.50, 0.185, 0.038, 95.0, 0.93),  # sfx-050: breathy play-bow huff
 )

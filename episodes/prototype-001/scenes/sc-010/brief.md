@@ -19,3 +19,5 @@ Working title: **A sombra pulou?** One fixed shot gives the puppy and its full g
 | 16–20 s | Play bow and wag. End on the puppy's reaction. |
 
 The picture follows the hop from the accepted story handoff. The animatic uses timed PT-BR text and scratch effects with no music. Review the picture once muted for the visual test. Later speech and music may be tested against the approved timing.
+
+Revision v002 replaces the opening entrance with planted feet and the sideways test with a sideways hop. The first surprise reaches its peak around 4.8 seconds. The puppy holds the pose before looking back toward the shadow.

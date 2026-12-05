@@ -33,3 +33,9 @@ The commission specifies the agreed frame rate, resolution, and audio format. St
 - The first representative scene should exercise an actual dialogue take, editorial timing, Blender and FFmpeg delivery, and recovery of the exact source and review versions from another session. Record elapsed and hands-on time separately.
 
 Tool references: [Blender background rendering](https://docs.blender.org/manual/pt/4.5/advanced/command_line/render.html), [Blender Video Sequencer](https://docs.blender.org/manual/en/latest/video_editing/), [ffprobe](https://ffmpeg.org/ffprobe.html), and [Eleven Music](https://elevenlabs.io/docs/overview/capabilities/music).
+
+## Picture review and local finishing
+
+Use one editable scene and shared shot timings for the Work preview, reference stills, and local master. Review the movement at playback speed and inspect a few representative poses at full resolution. Check planted paws against a fixed ground feature, pause on the first reaction, and watch whether the puppy's gaze and posture identify what surprised it. A high-resolution still can reveal lighting or model issues while the preview reveals sliding and timing.
+
+The episode's [render instructions](../../episodes/prototype-001/scenes/sc-010/RENDER.md) specify how to rebuild the scene, render, create the scratch sound bed, and assemble the review cut or master on a local machine. Record actual dimensions, frame rate, elapsed time and file sizes with the revision. Use measured output to choose the next production profile.

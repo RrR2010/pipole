@@ -17,8 +17,13 @@ def material(name: str, rgb: Vec3) -> bpy.types.Material:
     result = bpy.data.materials.new(name)
     result.diffuse_color = (*rgb, 1.0)
     result.use_nodes = True
-    result.node_tree.nodes["Principled BSDF"].inputs["Base Color"].default_value = (*rgb, 1)
-    result.node_tree.nodes["Principled BSDF"].inputs["Roughness"].default_value = 0.9
+    surface = result.node_tree.nodes["Principled BSDF"]
+    surface.inputs["Base Color"].default_value = (*rgb, 1)
+    surface.inputs["Roughness"].default_value = 0.9
+    surface.inputs["Specular IOR Level"].default_value = 0
+    # A matte emissive floor and faces provide stable fill without world sampling.
+    surface.inputs["Emission Color"].default_value = (*rgb, 1)
+    surface.inputs["Emission Strength"].default_value = 0.36
     return result
 
 
@@ -69,7 +74,8 @@ def puppy() -> None:
     glint = material("Puppy · eye glint", (0.95, 0.92, 0.75))
     teal = material("Puppy · collar", (0.035, 0.36, 0.32))
 
-    root = group("Puppy · travel", (-1.12, -0.14, 0))
+    root = group("Puppy · travel", (0.02, -0.09, 0))
+    root.rotation_euler.z = math.radians(12)
     body = group("Puppy · body and bow", (0, 0, 0.63), root)
     ellipsoid("Body", body, (0, 0.04, 0), (0.43, 0.65, 0.35), ochre)
     ellipsoid("Chest", body, (0, -0.31, -0.035), (0.32, 0.34, 0.32), cream)
@@ -86,8 +92,13 @@ def puppy() -> None:
                   (0.073, 0.038, 0.085), ink)
         ellipsoid(f"Eye glint {side}", head, (side * 0.18 + 0.018, -0.395, 0.195),
                   (0.018, 0.014, 0.019), glint)
-        keys(ear, "rotation_euler", [(0, (0, 0, 0)), (14.67, (-25, 0, 0)),
-                                    (15.25, (22, 0, 0)), (15.63, (0, 0, 0))])
+        keys(ear, "rotation_euler", [
+            (0, (0, 0, 0)), (4.60, (0, 0, 0)), (4.79, (-16, -side * 117, 0)),
+            (5.26, (-16, -side * 117, 0)), (5.63, (0, -side * 25, 0)),
+            (6.07, (0, 0, 0)), (7.69, (0, 0, 0)), (7.82, (-24, -side * 21, 0)),
+            (8.13, (14, 0, 0)), (8.33, (0, 0, 0)), (14.52, (0, 0, 0)),
+            (14.79, (-23, -side * 21, 0)), (15.31, (14, 0, 0)), (15.51, (0, 0, 0)),
+        ])
 
     tail = group("Puppy · wag", (0, 0.52, 0.14), body)
     ellipsoid("Tail base", tail, (0, 0.16, 0.21), (0.10, 0.11, 0.29), ochre, (-29, 0, 0))
@@ -100,44 +111,47 @@ def puppy() -> None:
                       (0.117, 0.127, 0.25), ochre)
             ellipsoid(f"Paw {side} {front}", paw, (0, -0.065, -0.43),
                       (0.144, 0.184, 0.088), cream if front == -1 else ochre)
-            direction = side * front
-            points = [(0, (0, 0, 0)), (1.18, (direction * 22, 0, 0)),
-                      (1.51, (-direction * 18, 0, 0)), (1.88, (direction * 18, 0, 0)),
-                      (2.48, (0, 0, 0)), (7.48, (0, 0, 0)),
-                      (7.83, (0, side * (19 if front == -1 else 10), 0)),
-                      (8.08, (0, 0, 0)), (14.45, (0, 0, 0)),
-                      (14.81, (front * 23, 0, 0)), (15.25, (0, 0, 0))]
-            keys(paw, "rotation_euler", points)
-            if front == -1:
-                keys(paw, "location", [(15.25, (side * 0.28, -0.35, 0.52)),
-                                       (16.9, (side * 0.28, -0.43, 0.42))])
+            keys(paw, "rotation_euler", [
+                (0, (0, 0, 0)), (7.61, (0, 0, 0)),
+                (7.83, (front * 19, 0, 0)), (8.08, (0, 0, 0)),
+                (14.51, (0, 0, 0)), (14.79, (front * 25, 0, 0)),
+                (15.25, (0, 0, 0)),
+            ])
 
-    keys(root, "location", [(0, (-1.12, -0.14, 0)), (0.75, (-1.12, -0.14, 0)),
-                            (1.17, (-0.76, -0.11, 0.07)), (1.37, (-0.55, -0.11, 0)),
-                            (1.76, (-0.24, -0.09, 0.075)), (2.12, (0.06, -0.09, 0)),
-                            (7.49, (0.06, -0.09, 0)), (7.81, (0.50, -0.09, 0.10)),
-                            (8.08, (1.02, -0.09, 0)), (14.43, (1.02, -0.09, 0)),
-                            (14.79, (1.05, -0.09, 0.65)), (15.25, (1.09, -0.09, 0))])
-    keys(root, "rotation_euler", [(0, (0, 0, 65)), (2.25, (0, 0, 15)),
-                                  (4.5, (0, 0, 29)), (7.3, (0, 0, 17)),
-                                  (8.08, (0, 0, 17)), (9.35, (0, 0, 41)),
-                                  (14.38, (0, 0, 23)), (16.4, (0, 0, 55))])
-    keys(head, "rotation_euler", [(0, (0, 0, 0)), (3.2, (0, 0, 0)),
-                                  (4.5, (27, -8, 28)), (5.4, (22, 11, 30)),
-                                  (7.6, (13, 0, 9)), (9.2, (22, -23, 19)),
-                                  (12.4, (12, -5, 15)), (14.1, (15, 0, 26)),
-                                  (14.81, (-11, 0, 5)), (15.6, (27, 6, 25)),
-                                  (17.04, (-20, -10, 22)), (18.2, (-20, 8, 22))])
-    keys(body, "location", [(0, (0, 0, 0.63)), (13.7, (0, 0, 0.63)),
-                             (14.35, (0, 0, 0.50)), (14.52, (0, 0, 0.63)),
-                             (15.25, (0, 0, 0.52)), (15.54, (0, 0, 0.63)),
-                             (16.95, (0, 0, 0.50)), (19.6, (0, 0, 0.50))])
-    keys(body, "rotation_euler", [(0, (0, 0, 0)), (13.8, (0, 0, 0)),
-                                    (14.38, (13, 0, 0)), (14.80, (-10, 0, 0)),
-                                    (15.58, (0, 0, 0)), (16.95, (24, 0, 0))])
-    wag_points = [(0, (0, 0, 0)), (2.18, (0, 0, 20)), (2.5, (0, 0, -24)),
-                  (2.83, (0, 0, 14)), (3.21, (0, 0, 0))]
-    wag_points.extend((16.45 + i * 0.17, (0, 0, 35 * (-1) ** i)) for i in range(20))
+    # Only move the entire puppy between takeoff and touchdown.
+    keys(root, "location", [
+        (0, (0.02, -0.09, 0)), (7.58, (0.02, -0.09, 0)),
+        (7.82, (0.42, -0.09, 0.34)), (8.08, (0.83, -0.09, 0)),
+        (14.43, (0.83, -0.09, 0)), (14.82, (0.83, -0.09, 0.62)),
+        (15.25, (0.83, -0.09, 0)),
+    ])
+    keys(head, "rotation_euler", [
+        (0, (0, 0, 0)), (3.80, (0, 0, 0)), (4.46, (16, -8, 25)),
+        (4.60, (18, -8, 26)), (4.79, (-22, -8, 10)),
+        (5.26, (-22, -8, 10)), (5.70, (12, -8, 41)), (6.61, (18, -17, 45)),
+        (7.42, (18, -17, 45)), (7.83, (-2, 0, 27)), (8.34, (20, -9, 44)),
+        (9.25, (14, 13, 48)), (10.92, (14, 13, 48)), (11.44, (2, -4, -26)),
+        (13.27, (2, -4, -26)), (13.58, (15, 0, 33)),
+        (14.82, (-18, 0, 16)), (15.68, (19, 5, 42)),
+        (17.04, (-17, -10, 32)), (18.20, (-17, 8, 36)),
+    ])
+    keys(body, "location", [
+        (0, (0, 0, 0.63)), (4.60, (0, 0, 0.63)), (4.79, (0, 0.14, 0.66)),
+        (5.26, (0, 0.14, 0.66)), (6.15, (0, 0, 0.63)), (7.28, (0, 0, 0.63)),
+        (7.55, (0, 0, 0.54)), (7.77, (0, 0, 0.63)), (8.13, (0, 0, 0.55)),
+        (8.41, (0, 0, 0.63)), (13.67, (0, 0, 0.63)), (14.38, (0, 0, 0.48)),
+        (14.57, (0, 0, 0.63)), (15.31, (0, 0, 0.51)), (15.61, (0, 0, 0.63)),
+        (16.95, (0, 0.05, 0.53)),
+    ])
+    keys(body, "rotation_euler", [
+        (0, (0, 0, 0)), (4.60, (0, 0, 0)), (4.79, (-12, 0, 0)),
+        (5.26, (-12, 0, 0)), (6.15, (0, 0, 0)), (13.77, (0, 0, 0)),
+        (14.38, (12, 0, 0)), (14.82, (-10, 0, 0)), (15.63, (0, 0, 0)),
+        (16.95, (26, 0, 0)),
+    ])
+    wag_points = [(0, (0, 0, 12)), (0.55, (0, 0, -14)), (1.0, (0, 0, 10)),
+                  (1.55, (0, 0, 0))]
+    wag_points.extend((16.95 + i * 0.17, (0, 0, 39 * (-1) ** i)) for i in range(18))
     keys(tail, "rotation_euler", wag_points)
 
 
@@ -149,7 +163,8 @@ def child() -> None:
     shorts = material("Child · mulberry shorts", (0.25, 0.09, 0.23))
     shoe = material("Child · shoes", (0.43, 0.15, 0.073))
     eye = material("Child · eyes", (0.018, 0.010, 0.013))
-    root = group("Child · travel", (-3.0, 0.35, 0))
+    root = group("Child · planted stance", (-2.40, 0.31, 0))
+    root.rotation_euler.z = math.radians(26)
     ellipsoid("Child torso", root, (0, 0, 1.0), (0.33, 0.23, 0.43), shirt)
     ellipsoid("Child shorts", root, (0, -0.005, 0.67), (0.33, 0.22, 0.20), shorts)
     for side in (-1, 1):
@@ -174,11 +189,6 @@ def child() -> None:
                                          (5.75, (-18, -58, -9)), (7.25, (-18, -58, -9)),
                                          (8.8, (0, -13, 0)), (16.8, (-12, -37, 0)),
                                          (19, (0, -13, 0))])
-    keys(root, "location", [(0, (-3.0, 0.35, 0)), (1.55, (-2.65, 0.33, 0.023)),
-                             (2.43, (-2.40, 0.31, 0))])
-    keys(root, "rotation_euler", [(0, (0, 0, 35)), (2.65, (0, 0, 33)),
-                                   (11.05, (0, 0, 31)), (11.6, (0, 0, 11)),
-                                   (12.7, (0, 0, 11)), (13.23, (0, 0, 33))])
     keys(head, "rotation_euler", [(0, (0, 0, 0)), (4.4, (20, -6, 12)),
                                    (10.92, (16, -7, 12)), (11.45, (-9, 3, -10)),
                                    (12.66, (-9, 3, -10)), (13.19, (20, -7, 18)),
@@ -191,13 +201,14 @@ def aim(obj: bpy.types.Object, target: Vec3) -> None:
     obj.rotation_euler = (Vector(target) - obj.location).to_track_quat("-Z", "Y").to_euler()
 
 
-def build(width: int, output: Path) -> None:
+def build(width: int, output: Path, samples: int) -> None:
     """Set up an orthographic shot with a real directional shadow."""
     bpy.ops.wm.read_factory_settings(use_empty=True)
     scene = bpy.context.scene
     scene.render.engine = "CYCLES"
     scene.cycles.device = "CPU"
-    scene.cycles.samples = 2
+    scene.cycles.samples = samples
+    scene.cycles.use_adaptive_sampling = False
     scene.cycles.use_denoising = False
     scene.cycles.max_bounces = 1
     scene.cycles.diffuse_bounces = 0
@@ -214,30 +225,31 @@ def build(width: int, output: Path) -> None:
     world = bpy.data.worlds.new("Soft daylight")
     world.use_nodes = True
     world.node_tree.nodes["Background"].inputs["Color"].default_value = (0.54, 0.66, 0.76, 1)
-    world.node_tree.nodes["Background"].inputs["Strength"].default_value = 0.29
+    world.node_tree.nodes["Background"].inputs["Strength"].default_value = 0
     scene.world = world
     bpy.ops.mesh.primitive_plane_add(size=200)
     floor = bpy.context.object
     floor.name = "Sunny yard · ground"
     floor.data.materials.append(material("Warm sand", (0.73, 0.55, 0.33)))
-    bpy.ops.object.light_add(type="SUN", location=(-7.0, -2.55, 6.4))
+    bpy.ops.object.light_add(type="SUN", location=(-6.7, 2.4, 7.8))
     sun = bpy.context.object
     sun.name = "Fixed sunlight · shadow test"
     sun.data.energy = 2.65
-    sun.data.angle = 0.018
+    sun.data.angle = 0
     aim(sun, (0, 0, 0))
 
     puppy()
     child()
-    bpy.ops.object.camera_add(location=(0, -10, 9.3))
+    bpy.ops.object.camera_add(location=(2.0, -11, 6.65))
     camera = bpy.context.object
     camera.name = "Wide framing · first scene"
     camera.data.type = "ORTHO"
-    camera.data.ortho_scale = 8.55
-    aim(camera, (0.19, 0.2, 0.65))
+    camera.data.ortho_scale = 7.45
+    aim(camera, (0.42, 0.06, 0.80))
     scene.camera = camera
-    for second, name in [(0, "Enter"), (4.5, "Notice"), (5.8, "Line 010"),
-                         (8.08, "Step Contact"), (11.2, "Line 020"), (14.43, "Takeoff"),
+    for second, name in [(0, "Planted Setup"), (4.60, "Startle"), (5.26, "Inspect"),
+                         (5.8, "Line 010"), (7.58, "Side Hop Takeoff"), (8.08, "Side Hop Contact"),
+                         (11.2, "Line 020"), (14.43, "Takeoff"),
                          (15.25, "Hop Contact"), (16.95, "Play Bow")]:
         scene.timeline_markers.new(name, frame=round(second * FPS) + 1)
     scene.frame_set(1)
@@ -248,10 +260,13 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--blend", required=True, type=Path)
     parser.add_argument("--frames", required=True, type=Path)
-    parser.add_argument("--width", default=480, type=int)
+    parser.add_argument("--width", default=640, type=int)
+    parser.add_argument("--samples", default=8, type=int)
     parser.add_argument("--sample-frame", type=int)
     args = parser.parse_args(sys.argv[sys.argv.index("--") + 1:])
-    build(args.width, args.frames.resolve())
+    if args.width < 16 or args.width % 16 or args.samples < 1:
+        parser.error("width must be a positive multiple of 16 and samples must be positive")
+    build(args.width, args.frames.resolve(), args.samples)
     args.blend.parent.mkdir(parents=True, exist_ok=True)
     bpy.ops.wm.save_as_mainfile(filepath=str(args.blend.resolve()))
     if args.sample_frame is not None:
