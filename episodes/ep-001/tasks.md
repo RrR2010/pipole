@@ -3,3 +3,4 @@
 | Task | Scope | Owner | Reviewer | Depends on | Status | Brief |
 | --- | --- | --- | --- | --- | --- | --- |
 | task-010 | Reusable projection wall and flashlight stand | Modeling executor | Visual director | Yard design and existing flashlight | accepted | [Modeling brief](tasks/task-010-model-yard-wall-and-stand.md) |
+| task-020 | Patio, gate, planters and yard assembly | Modeling executor · GPT-6.2 Astra | Visual director | Task 010 and concept sheet | accepted | [Modeling brief](tasks/task-020-model-the-backyard.md) |

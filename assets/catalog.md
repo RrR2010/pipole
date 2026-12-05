@@ -7,5 +7,8 @@ The catalog records the current reusable 3D sources and modeling commissions. Ep
 | `flashlight` | Prop | Reusable in yard study | [Python builder](props/flashlight.py). Animated button and beam, grip and button contacts. Root at grip center, local +Y forward and +Z up. Tested in Blender 4.3.2. |
 | `yard_projection_wall` | Environment | Approved for EP-001 | [Python builder](environments/yard_projection_wall.py). Rounded coping and a clean matte face. Root at patio level with a `ProjectionCenter` anchor. |
 | `flashlight_stand` | Prop | Approved for EP-001 | [Python builder](props/flashlight_stand.py). Two contoured seats and a `FlashlightMount` anchor for the approved prop. |
+| `yard_patio` | Environment | Approved for EP-001 | [Python builder](environments/yard_patio.py). 270 rounded terracotta tiles on the existing walking grade. |
+| `yard_entry` | Environment | Approved for EP-001 | [Python builder](environments/yard_entry.py). Teal gate and short fence. Named `GateHinge` and `PathCenter` controls. |
+| `yard_planter` | Prop | Approved for EP-001 | [Python builder](props/yard_planter.py). Clay planter with repeatable seeded foliage. |
 
-The boy and puppy still use the episode's [prototype builders](../episodes/prototype-001/scenes/sc-010/build_animatic.py). Patio and planters are [yard-study geometry](../episodes/ep-001/build_yard_study.py). The episode can continue to stage shots with these sources.
+The boy and puppy still use the episode's [prototype builders](../episodes/prototype-001/scenes/sc-010/build_animatic.py). The reusable yard assets are assembled in the [yard study](../episodes/ep-001/build_yard_study.py). The episode can continue to stage shots with these sources.

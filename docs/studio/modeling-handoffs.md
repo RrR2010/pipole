@@ -10,6 +10,10 @@ The business director assigns the work and maintains the episode task index. Vis
 | Editable version | `assets/<category>/<asset_id>.py` or a versioned Blender source | Asset generator or manually modeled source, coordinate conventions, controls and dependencies |
 | Episode manifest | `episodes/<episode-id>/manifest.md` | Accepted source commit, optional binary checksum, and scene dependencies |
 
+## Visual references
+
+For a scene-level commission, visual direction supplies two to five consistent views of the same space. Include the main camera, a reverse or entrance view, and a material or prop detail when it affects the task. The brief identifies the review artifact and states which dimensions, axes and shot constraints are fixed. The executor checks the reference views before modeling and delivers a comparable scene render for review.
+
 ## Asset contract
 
 - Use lower-case snake case for technical IDs and filenames. Examples are `flashlight`, `yard_projection_wall` and `flashlight_stand`. Keep the ID during revisions. Git tracks text revisions. A stored binary or preview can carry a suffix such as `flashlight_stand_v001.blend`.

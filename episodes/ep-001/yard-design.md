@@ -4,9 +4,9 @@ The episode takes place in a small family yard at dusk. The boy enters from the 
 
 Use the same wide setup for the explanatory comparison. Mark a near and a far position in the staging, with the flashlight kept fixed. The yard study physically renders both dog positions against the same wall. The shorter distance to the source makes the silhouette larger in this setup.
 
-The first reusable hero prop is the flashlight. Its separate root, grip anchor, button anchor, and beam allow a carry, a set-down, and a visible switch press. The silhouette uses a broad bezel, a short grip, and a raised button. Test the button contact and the flashlight's orientation before animating the close shot. The wall, patio and greenery are initial scene geometry. They establish composition and scale for individual modeling passes.
+The first reusable hero prop is the flashlight. Its separate root, grip anchor, button anchor, and beam allow a carry, a set-down, and a visible switch press. The silhouette uses a broad bezel, a short grip, and a raised button. Test the button contact and the flashlight's orientation before animating the close shot. The [asset catalog](../../assets/catalog.md) records the reusable pieces used for the current yard study.
 
-The next environment pass can start with the wall and low support. Keep the projection zone broad and plain, then add character through the coping, seams, wood edges, and planters near the outside of the frame.
+The yard uses a reusable plaster wall, wooden stand, terracotta patio, entrance gate and seeded planters. A reverse render checks the entry path and gate. The gate can be posed for the boy's arrival when shot animation begins.
 
 ## Review sources
 
@@ -14,7 +14,7 @@ The next environment pass can start with the wall and low support. Keep the proj
 - [Flashlight generator](../../assets/props/flashlight.py)
 - [Yard study](build_yard_study.py)
 
-From the repository root, build the editable scene and its three reference frames:
+From the repository root, build the editable scene and its four reference frames:
 
 ```bash
 blender -b -t 8 --python-exit-code 1 -P episodes/ep-001/build_yard_study.py -- /tmp/pipole-yard-study

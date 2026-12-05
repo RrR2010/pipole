@@ -15,28 +15,15 @@ sys.path.insert(0, str(HERE.parent / "prototype-001" / "scenes" / "sc-010"))
 from flashlight import build_flashlight
 from flashlight_stand import build_flashlight_stand
 from yard_projection_wall import build_yard_projection_wall
+from yard_entry import build_yard_entry
+from yard_patio import build_yard_patio
+from yard_planter import build_yard_planter
 from build_animatic import aim, child, ellipsoid, material, puppy
 from build_camera_animatic import block
 
 FLASHLIGHT_POS = (-1.0, -4.15, 0.55)
 NEAR = (-0.3, -1.48, 0)
 FAR = (-0.3, 1.35, 0)
-
-
-def planter(name: str, x: float, y: float, pot: bpy.types.Material,
-            leaves: list[bpy.types.Material]) -> None:
-    """Add low rounded greenery outside the demonstration area."""
-    bpy.ops.mesh.primitive_cone_add(vertices=24, radius1=0.22, radius2=0.35,
-                                   depth=0.48, location=(x, y, 0.24))
-    base = bpy.context.object
-    base.name = name
-    base.data.materials.append(pot)
-    for index in range(8):
-        angle = math.tau * index / 8
-        ellipsoid(f"{name} leaf {index}", base,
-                  (0.16 * math.cos(angle), 0.14 * math.sin(angle), 0.38 + 0.06 * (index % 3)),
-                  (0.13, 0.12, 0.24), leaves[index % len(leaves)],
-                  (14 * math.sin(angle), 20 * math.cos(angle), 0))
 
 
 def configure() -> bpy.types.Scene:
@@ -58,21 +45,24 @@ def configure() -> bpy.types.Scene:
 
     block("Yard ground", (0, 0, -0.22), (40, 40, 0.4),
           material("Lawn green", (0.14, 0.24, 0.15)))
-    grout = material("Patio joints", (0.21, 0.12, 0.10))
-    block("Terracotta patio", (0, -0.15, -0.065), (11, 9, 0.13), grout)
-    tiles = [material(f"Tile {i}", rgb) for i, rgb in enumerate(
-        ((0.36, 0.21, 0.17), (0.39, 0.23, 0.18), (0.34, 0.20, 0.17)))]
-    for row in range(9):
-        for col in range(11):
-            block("Patio tile", (col - 5, row - 4.15, 0.002), (0.985, 0.985, 0.012),
-                  tiles[(row * 7 + col * 11 + row * col) % len(tiles)])
+    patio = build_yard_patio()
+    patio.location.y = -0.15
     wall = build_yard_projection_wall()
     wall.location = (0.25, 4.32, 0)
-    pot = material("Clay planters", (0.36, 0.16, 0.10))
-    leaves = [material("Sage leaves", (0.12, 0.35, 0.20)),
-              material("Mint leaves", (0.20, 0.44, 0.22))]
-    for x, y in ((-4.5, 3.55), (-3.6, 3.75), (4.95, 3.5), (5.4, 2.7)):
-        planter("Edge planter", x, y, pot, leaves)
+    entry = build_yard_entry()
+    entry.location = (-6.4, -1.1, 0)
+    entry.rotation_euler.z = math.radians(90)
+    step = material("Entry path terracotta", (0.42, 0.22, 0.15))
+    for x in (-6.25, -5.95, -5.65):
+        block("Entry stepping slab", (x, -1.10, -0.018), (0.25, 0.90, 0.052), step)
+    for seed, (x, y, scale) in enumerate((
+        (-4.62, 3.52, 1.12), (-3.69, 3.7, 0.75), (5.02, 3.47, 1.02),
+        (5.61, 2.68, 0.71), (-5.69, -2.67, 0.86), (-5.77, 0.3, 1.0), (-6.55, 2.10, 1.25),
+    )):
+        planter = build_yard_planter(seed=seed)
+        planter.location = (x, y, 0.008)
+        planter.scale = (scale,) * 3
+        planter.rotation_euler.z = math.radians(seed * 51)
     stand = build_flashlight_stand()
     stand.location = (-1.0, -4.15, 0)
     stand.rotation_euler.z = math.radians(-9)
@@ -107,7 +97,7 @@ def configure() -> bpy.types.Scene:
 
 
 def render_study(output: Path) -> None:
-    """Save an editable study and render views with an identical wide camera."""
+    """Save an editable study and render matching shadow views, the entrance and the switch."""
     scene = configure()
     bpy.ops.object.camera_add(location=(8.3, -6.45, 4.55))
     camera = bpy.context.object
@@ -121,6 +111,11 @@ def render_study(output: Path) -> None:
         dog.location = position
         scene.render.filepath = str(output / f"{label}.png")
         bpy.ops.render.render(write_still=True)
+    scene.render.filepath = str(output / "entry.png")
+    camera.location = (0.3, 3.85, 3.05)
+    camera.data.lens = 29
+    aim(camera, (-5.36, -0.92, 1.05))
+    bpy.ops.render.render(write_still=True)
     scene.render.filepath = str(output / "flashlight.png")
     camera.location = (0.65, -2.9, 1.68)
     camera.data.lens = 62
