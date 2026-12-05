@@ -12,7 +12,7 @@ SECONDS = 89.5
 PROOF_FRAMES = {
     "entrada": 16,
     "lanterna": 40,
-    "sombra_grande": 67,
+    "sombra_grande": 241,
     "sombra_pequena": 151,
     "refrão": 349,
     "recapitulação": 504,
