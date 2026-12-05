@@ -12,3 +12,7 @@ The [V3.3 animatic](story-v3.3.md) is the accepted Gate 2 baseline ([decision](d
 | `yard_planter` | Clay planter with repeatable seeded foliage. | [Builder](../../assets/props/yard_planter.py) · Git blob `77fc8b191139b282da6547ff49ff13295e765d91` |
 
 [Task 010](tasks/task-010-model-yard-wall-and-stand.md) records the model review and exact source revisions. Recreate the current set with the [yard generator](build_yard_study.py). The boy and puppy use prototype geometry. [Task 020](tasks/task-020-model-the-backyard.md) records the environment extension.
+
+## Gate 3 preparation
+
+The [production picture and sound pass](production/README.md) derives the 24 fps scene and review mix from the V3.3 baseline. Film finishing and Gate 3 remain pending.

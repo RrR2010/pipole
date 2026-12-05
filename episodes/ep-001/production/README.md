@@ -1,0 +1,37 @@
+# EP-001 · Production picture and sound
+
+The approved [V3.3 timing](../story-v3.3.md) is the baseline. The first production pass keeps its camera cuts, flashlight behavior, gestures and 89.5-second duration. It interpolates the approved animation onto a 24 fps timeline and restores the patio's procedural surface detail. The boy and puppy remain editable study meshes.
+
+## Rebuild the production picture
+
+From the repository root, use Blender 4.3.2 and Python. On Linux:
+
+```bash
+python3 episodes/ep-001/animatic/build.py --output build/ep001_v33
+blender -b build/ep001_v33/Pipole_EP001_Animatic_V3_3.blend -t 8 \
+  --python-exit-code 1 -P episodes/ep-001/production/build_picture.py -- \
+  build/ep001_production --proofs
+```
+
+The result is a 1920 × 1080 editable scene at 24 fps, plus six 960 × 540 review stills. The builder checks approved camera names, flashlight energy, and evaluated actor and prop transforms at cuts and selected action beats.
+
+Render an image sequence to an existing `frames` directory next to the generated scene when producing the complete picture. Keep frames 1–2148 at their original numbering for the edit.
+
+```bash
+mkdir -p build/ep001_production/frames
+blender -b build/ep001_production/Pipole_EP001_Production.blend -t 8 -a
+```
+
+## Audio handoff
+
+Record PT-BR dialogue and the original refrain from the approved cue table. Put dialogue, sung refrain, instrumental, and yard ambience with effects into separate 48 kHz WAV files on the same 89.5-second timeline. Start at frame 1. Preserve silence in the sung and instrumental tracks from 01:19 to 01:21.500, with yard ambience continuing. Match accepted spoken and sung lengths to the gesture cues before final lip sync. Validate and mix the four aligned tracks with FFmpeg and ffprobe on PATH:
+
+```bash
+python3 episodes/ep-001/production/prepare_delivery_audio.py \
+  --dialogue dialogue.wav --vocals vocals.wav --instrumental instrumental.wav \
+  --sfx yard-and-effects.wav --output build/ep001_production/review.wav
+```
+
+The script checks track lengths and silence in the dialogue, vocals and instrumental during the ambience hold. It writes a 48 kHz 24-bit stereo PCM review mix.
+
+The production proofs use the provisional character models. Final voice performances, complete rendered picture, and final cut remain to be delivered for Gate 3.
