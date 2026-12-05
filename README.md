@@ -4,7 +4,7 @@ Pipolê is an educational 3D animated channel in Brazilian Portuguese for presch
 
 ## The episode
 
-Two recurring characters play and talk with each other. One notices something interesting, and they make a guess, try something, and discover what happens. Either character can lead the discovery. They occasionally invite the child to guess, point, count, or say a word, then give the child a moment to respond. The amount and timing of participation can be refined episode by episode.
+A child and a puppy make up the recurring duo. They play and express themselves together. One notices something interesting, and they make a guess, try something, and discover what happens. Either character can lead the discovery. They occasionally invite the child to guess, point, count, or say a word, then give the child a moment to respond. The amount and timing of participation can be refined episode by episode.
 
 Episodes run about 1 to 2½ minutes. Each episode focuses on one idea the child can see or hear in the story, such as an everyday phenomenon, a word, a number, or a color. A short sung phrase can reinforce the discovery when it fits the scene.
 
@@ -16,4 +16,4 @@ Blender is the basis for 3D production. The recurring production workflow should
 
 ## Production direction
 
-The general master plan translates this vision into the pilot scope and shared priorities. The editorial, visual, audio, and agent-assisted production plans derive from it. Character identity, setting, and pilot story are developed through those plans. Modeling is delegated once the plans define the assets, their intended use, and their acceptance criteria.
+The [pilot master plan](docs/master-plan.md) translates this vision into pilot scope and discipline priorities. The [studio operating model](docs/studio/operating-model.md) defines how the business director, discipline directors, and production agents work together. [Agent instructions](AGENTS.md) are the entry point for any new assignment.

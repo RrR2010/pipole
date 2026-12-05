@@ -1,0 +1,88 @@
+# Production records and repository layout
+
+Create paths when their first artifact exists. Keep planning, manifests, source scripts, and approved text in Git. Link sizeable or restricted media by an immutable version in the storage approved for that commission. Use repository-managed large files only after agreeing on access and size limits. Keep temporary renders, caches, secrets, and third-party material without redistribution rights outside the public repository.
+
+```text
+AGENTS.md
+README.md
+docs/
+  master-plan.md
+  studio/                        Authority, charters, workflow, record templates
+  series/                        Approved editorial, visual, voice, and music guides
+production/
+  slate.md                       Backlog, current commission, owner, next decisions
+  decisions/                     Studio, series, or cross-episode decisions
+library/
+  catalog.md                     Accepted reusable assets and source references
+  characters/<character-id>/
+  environments/<environment-id>/
+  props/<asset-id>/
+  audio/<asset-id>/
+episodes/
+  <episode-id>/
+    brief.md                     Scope, intent, budget, and delivery criteria
+    manifest.md                  Accepted revisions and package status
+    decisions.md                 Episode-specific decisions and their effects
+    script.md                    Beats, dialogue, and line IDs
+    scenes/
+      <scene-id>/
+        brief.md                 Shot intent, action, and audio dependencies
+        tasks/                   Briefs and handoffs by task ID
+    audio/                       Cue and take sheets, stem references
+    edit/                        Cut revisions, timing map, captions, review
+    delivery/                    Master and preview references, release record
+pipeline/                        Versioned automation, once needed
+```
+
+Use `prototype-001` or `ep-001` for production IDs. Use `sc-010`, `sh-010`, `ln-010`, and `cue-010` within their parent scope. The parent path supplies context, for example `ep-001/sc-010/sh-010`. Choose readable descriptive IDs for reusable assets. Keep identity stable across revisions, for example `ep-001_sc-010_ln-020_take-v002.wav`. Keep unpublished or restricted file links in the authorized production surface and use a safe opaque reference in a public record when needed. Record a version identifier or checksum that lets authorized agents recover the same bytes.
+
+## Minimum records
+
+Use the fields below as copyable Markdown structures. One record may serve several purposes on the prototype when its owner and revision are clear.
+
+### Episode or prototype brief
+
+- ID, responsible director, and current revision
+- Audience, what the child should notice, and what the scene tests
+- Scope, intended duration, relevant series references, and dependencies
+- Reviewable deliverables and criteria, budget and tools, review owner, and review date
+
+### Scene brief
+
+- Episode and scene IDs, owner, input revisions, and narrative beat
+- Shot IDs and purpose, visible action and props, staging, and intended durations
+- Line IDs and verbatim text, cue IDs, audience response pause, and dependencies between picture and audio
+- Preview criteria and acceptance conditions, including dependencies that can be deferred to later passes
+
+### Commission and handoff
+
+- Task ID and commissioning director
+- Assigned role, scope and owned paths, pinned inputs, dependencies, and receiver
+- Deliverables and acceptance evidence, authorized tools and allowance, and due date
+- Status, output revision and link, changes since previous pass, review evidence, cost or generation usage, and blockers
+- Reviewer verdict, date, and specific changes or accepted version
+
+### Manifest
+
+One row per unit consumed by production or review.
+
+| Scope and artifact ID | Owner | Status | Input revisions | Output revision and location | Review result and decision link |
+| --- | --- | --- | --- | --- | --- |
+| Scene, cut, asset, take, cue, or delivery | Responsible role | Workflow status | Exact approved sources | Commit, artifact version, or checksum | Reviewer, date, and result |
+
+Include package ID and revision, latest integrated preview, next gate, open blockers, and cumulative hands-on time and external usage. The manifest owner publishes a new package revision when any pinned input changes.
+
+### Decision record
+
+- ID, context, decision owner, date, and status
+- Decision, rationale, and meaningful alternatives considered
+- Affected records and revisions, approvals required again, and next owner
+
+### Reusable asset or release record
+
+- Asset ID or release ID, owner, accepted revision, and source references
+- Relevant compatibility details such as rig, Blender version, dependencies, or audio format
+- Provenance and authorized use, including origin and rights for generated assets, voices, music, and effects
+- For release, exact cut, master and caption versions, quality review, Richard's decision, and published URL when available
+
+An episode may create assets locally. Promote an asset to the shared catalog through its discipline director, after checking reuse, compatibility, and rights. Episodes pin the accepted version they used so a later catalog update leaves existing cuts reproducible.
