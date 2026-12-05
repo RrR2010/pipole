@@ -10,8 +10,11 @@ import bpy
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 sys.path.insert(0, str(HERE.parents[1] / "assets" / "props"))
+sys.path.insert(0, str(HERE.parents[1] / "assets" / "environments"))
 sys.path.insert(0, str(HERE.parent / "prototype-001" / "scenes" / "sc-010"))
 from flashlight import build_flashlight
+from flashlight_stand import build_flashlight_stand
+from yard_projection_wall import build_yard_projection_wall
 from build_animatic import aim, child, ellipsoid, material, puppy
 from build_camera_animatic import block
 
@@ -63,18 +66,17 @@ def configure() -> bpy.types.Scene:
         for col in range(11):
             block("Patio tile", (col - 5, row - 4.15, 0.002), (0.985, 0.985, 0.012),
                   tiles[(row * 7 + col * 11 + row * col) % len(tiles)])
-    wall = material("Cream plaster", (0.69, 0.62, 0.49))
-    wall.node_tree.nodes["Principled BSDF"].inputs["Emission Strength"].default_value = 0.18
-    block("Clear garden wall", (0.25, 4.54, 2.05), (12.0, 0.44, 4.1), wall)
-    cap = material("Muted terracotta coping", (0.42, 0.235, 0.19))
-    block("Wall coping", (0.25, 4.51, 4.12), (12.16, 0.56, 0.15), cap)
+    wall = build_yard_projection_wall()
+    wall.location = (0.25, 4.32, 0)
     pot = material("Clay planters", (0.36, 0.16, 0.10))
     leaves = [material("Sage leaves", (0.12, 0.35, 0.20)),
               material("Mint leaves", (0.20, 0.44, 0.22))]
     for x, y in ((-4.5, 3.55), (-3.6, 3.75), (4.95, 3.5), (5.4, 2.7)):
         planter("Edge planter", x, y, pot, leaves)
-    support = material("Honey wood", (0.36, 0.20, 0.085))
-    block("Low wooden stand", (-1.0, -4.15, 0.22), (0.72, 0.9, 0.44), support)
+    stand = build_flashlight_stand()
+    stand.location = (-1.0, -4.15, 0)
+    stand.rotation_euler.z = math.radians(-9)
+    mount = bpy.data.objects[f"{stand.name}.FlashlightMount"]
 
     puppy()
     child()
@@ -95,13 +97,12 @@ def configure() -> bpy.types.Scene:
     ellipsoid("Tapered tail end", tail, (0, 0.37, 0.19), (0.053, 0.135, 0.057), fur, (48, 0, 0))
 
     lamp = build_flashlight()
-    lamp.root.location = FLASHLIGHT_POS
+    lamp.root.parent = mount
+    lamp.root.location = (0, 0, 0)
     bpy.context.view_layer.update()
     lamp.light.data.energy = 5200
     lamp.light.data.spot_size = math.radians(72)
     lamp.light.data.spot_blend = 0.45
-    lamp.root.rotation_euler.z = math.radians(-9)
-    lamp.root.rotation_euler.x = math.radians(10)
     return scene
 
 
