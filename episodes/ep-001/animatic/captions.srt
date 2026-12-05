@@ -1,0 +1,59 @@
+1
+00:00:02,200 --> 00:00:05,300
+Vou brincar com a minha lanterna nova!
+
+2
+00:00:13,100 --> 00:00:15,850
+Nossa, que sombra gigante é essa?
+
+3
+00:00:22,000 --> 00:00:24,270
+Olha! Sua sombra ficou pequena.
+
+4
+00:00:27,100 --> 00:00:30,300
+E se você chegar mais perto da luz?
+
+5
+00:00:45,300 --> 00:00:48,100
+Longe da lanterna, a sombra fica pequena.
+
+6
+00:00:50,700 --> 00:00:53,550
+Perto da lanterna, a sombra fica grande.
+
+7
+00:00:55,000 --> 00:00:58,960
+Perto da luz, sombra grande!
+
+8
+00:00:59,000 --> 00:01:02,960
+Abre os braços, vem brincar!
+
+9
+00:01:03,000 --> 00:01:06,960
+Longe da luz, sombra pequena!
+
+10
+00:01:07,000 --> 00:01:10,960
+Mãos juntinhas, olha só!
+
+11
+00:01:11,000 --> 00:01:14,960
+Perto da luz, sombra grande!
+
+12
+00:01:15,000 --> 00:01:18,960
+Longe da luz, sombra pequena!
+
+13
+00:01:21,780 --> 00:01:25,470
+Hoje aprendemos: perto da lanterna, a sombra fica grande.
+
+14
+00:01:25,610 --> 00:01:27,440
+Longe, ela fica pequena.
+
+15
+00:01:27,880 --> 00:01:29,020
+Que legal!

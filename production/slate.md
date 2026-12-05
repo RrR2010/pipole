@@ -6,7 +6,7 @@ The business director maintains this slate. Review the [operating model](../docs
 | --- | --- | --- | --- |
 | Studio foundation | Business director | Accepted | Apply the studio workflow to the prototype and record what needs adjustment. |
 | [prototype-001](../episodes/prototype-001/tasks.md) | Business director | Approach validated | Review the v004 boy design refinement. |
-| [ep-001](../episodes/ep-001/brief.md) | Business director | Yard and prop study | The yard assets are approved. Use the [scene and model records](../episodes/ep-001/manifest.md) for V3 shot assembly. |
+| [ep-001](../episodes/ep-001/brief.md) | Business director | G2 approved | Prepare final performance, sound and picture passes from the [V3.3 baseline](../episodes/ep-001/manifest.md); G3 and publication are not yet approved. |
 
 The [recurring locations and color decision](decisions/002-recurring-locations-and-color.md) governs backyard and playroom look development. The pilot shadow scene remains on its existing staging source.
 
