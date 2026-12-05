@@ -23,7 +23,15 @@ Roles are responsibilities rather than a fixed agent count. For the first scene,
 
 ## Cadence
 
+See the [Work execution model and toolchain](work-environment.md) for how the business director launches executor sessions from director briefs.
+
 The business director reviews the slate, proposes one outcome for the cycle, and commissions the relevant directors. Directors send a short update at handoff, when blocked, and at review. The business director batches decisions for Richard with links to the exact work under review. After a milestone, capture time, cost, repeated rework, a lesson for the next episode, and any asset worth promoting.
+
+## Learning and maintenance
+
+At milestone review, record observations with the evidence, affected practice, and an owner. Directors can propose changes to the charter, series guide, brief template, or tool procedure they own. The business director reviews cross-discipline effects and updates the relevant source document through Git. Richard decides changes to the series promise, major creative direction, or spending commitments. Episode-specific observations stay with the episode until there is a clear reason to apply them more broadly.
+
+For a change that affects future commissions, link the evidence and decision, state which stage or artifacts it applies to, and update the relevant template or instructions in the same change. Existing approved episode packages retain their pinned inputs unless their owner reopens the affected stage. The next commission starts with the latest approved instructions and makes any newly adopted practice visible in its brief.
 
 ## Persistent studio memory
 

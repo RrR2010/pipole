@@ -8,4 +8,5 @@ Start with the [channel vision](README.md), the [pilot master plan](docs/master-
 - Keep dialogue, lyrics, captions, and performance copy in Brazilian Portuguese. Write repository operating documents, agent instructions, code, and comments in English.
 - Record the output version, review evidence, source or license references, open issues, and receiving role before handing off. Shared files have one owner at a time.
 - Keep credentials local to the authorized environment. Use approved media storage for files that do not belong in the public repository. Publication requires Richard's explicit release decision.
+- Use the [Work execution model](docs/studio/work-environment.md) for agent dispatch and tool choice. Record reusable lessons and propose changes through the owning director with evidence before treating them as studio practice.
 - Current phase: establish the studio foundation. Start scene work when the business director issues a prototype commission following the foundation review.

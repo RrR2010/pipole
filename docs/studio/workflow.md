@@ -13,7 +13,7 @@ Each stage has a versioned input, a visible exit criterion, and an accountable o
 
 ## Handoffs and changes
 
-1. The business director gives each commissioned director a task with pinned references, expected evidence, an owner, and a receiving role. Directors use the same format for executor tasks.
+1. The business director gives each commissioned director a task with pinned references, expected evidence, an owner, and a receiving role. Directors use the same format to prepare executor tasks. In Work, the business director launches or resumes those tasks and routes the delivery back to the named director for review.
 2. The producer updates the manifest and status when a handoff changes the package. Use `planned`, `in-progress`, `in-review`, `changes-requested`, `accepted`, or `blocked`. The recipient records acceptance or a change request against a specific revision. Record the blocker and responsible owner when work cannot proceed.
 3. On a downstream-affecting change, the originator records what changed, which shots, lines, or cues are affected, and the expected time or cost impact. The owner of the locked baseline chooses whether to reopen it. The producer marks affected approvals for renewed review and can leave unaffected work moving on the previous revision.
 4. Hand back exact versions and review links. Use a branch or pull request for repository changes and a versioned artifact reference for large media. The receiver checks the preview and acceptance criteria, then links the accepted revision in the manifest or returns actionable notes.
@@ -29,4 +29,4 @@ For each accepted take, record character and line IDs, script revision, exact sp
 
 ## Prototype review package
 
-Send Richard the playable scene, a brief statement of what it tested, director sign-offs or outstanding defects, human time and external usage, and a recommendation to continue, revise, or stop. Include the manifest revision and links to the editable source and approved artifacts. Use the outcome to update the studio references and decide the next commission.
+Send Richard the playable scene, a brief statement of what it tested, director sign-offs or outstanding defects, human time and external usage, and a recommendation to continue, revise, or stop. Include the manifest revision and links to the editable source and approved artifacts. Use the outcome to decide the next commission. Capture reusable findings with their evidence and follow the [learning and maintenance process](operating-model.md#learning-and-maintenance) to adopt changes in studio references.

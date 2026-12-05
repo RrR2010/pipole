@@ -1,0 +1,35 @@
+# ChatGPT Work and the production toolchain
+
+## Delegation in Work
+
+Use ChatGPT Work as the production desk. Richard provides direction in the primary conversation, and the business director runs the current commission and integrates the results. Use Git for durable briefs, decisions, approved revisions, and handoffs. Each new assignment should be resumable with the information in the repository and the authorized media references.
+
+The initial Pipolê exploration found first-level subagent tools in Work. It did not establish that a director subagent can spawn an executor. Remote delegation to Codex Cloud was also inconclusive after an authentication failure. The [ChatGPT Work help page](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex) describes Work and Codex as distinct surfaces and does not specify a nested delegation limit for Work. The [Responses API](https://developers.openai.com/api/docs/guides/responses-multi-agent) documents deeper agent trees for its own API mode. That capability has to be tested separately in the Work environment.
+
+Use one verified layer of launch authority as the operating baseline. A discipline director prepares the executor commission and later reviews the output. The business director launches or resumes the executor task and gives the executor the director's pinned brief and reviewer. The executor returns a versioned artifact and evidence. If a director session has ended, resume that role under a fresh task with the original brief and the executor handoff. Directors and executors may be siblings in the runtime while retaining their production reporting relationship.
+
+Before depending on nested delegation, verify with a bounded, no-spend assignment. Have a director request a real executor subagent, record whether it was launched by the director, receive a small artifact and review it. The business director verifies parentage, access to the same inputs, an explicit handoff, and the final review. Record the environment, result and observed depth. A two-level pass establishes that tested path, not a universal maximum. If the result is blocked or inconclusive, retain the baseline launch pattern. Check available tools per assignment and use isolated paths for parallel work on shared files.
+
+## Tool responsibilities
+
+| Purpose | First production choice | Output or remaining check |
+| --- | --- | --- |
+| Production coordination, scripts, cue sheets and captions | ChatGPT Work, Markdown, Git, and small Python helpers where useful | Briefs, approved text, line and cue IDs, versioned manifests, and SRT captions checked against the final cut. |
+| Concept and storyboard | Sketches, Inkscape for boards and vector graphics, optional image generation for exploratory references | Versioned boards reviewed by visual direction. Keep only reusable, approved design references in the series guide. |
+| Modeling, rigs, animation, lip sync, compositing and render | Blender with Python for repeatable tasks; desktop UI for hands-on art review; headless mode for reproducible jobs | Editable Blender sources and per-shot frame sequences. Use the approved audio and a short phoneme-to-mouth-pose test before adding dedicated lip-sync tooling. |
+| Dialogue | ElevenLabs for synthetic takes, with a scratch read as a fallback for timing | Approved PT-BR take, WAV at 48 kHz for editing, measured timings, rights and provenance. Confirm actual generation, retrieval of the source audio, and playback/import before locking a take. |
+| Music, effects and mix | Music and sound directors first use approved stems, licensed effects, or original recordings. Consider a DAW if cue editing or mixing requires it; consider Eleven Music once access, cost and rights are verified. | Dialogue, music and effects stems, cue provenance, and the stereo mix. The speech connector was verified for voice lookup only. |
+| Animatic and edit | Blender Video Sequencer for the initial editable timeline. Reevaluate a dedicated editor if revision or mixing overhead warrants it. | Editable cut, timing reference, captions, and review video. |
+| Encoding and technical quality | FFmpeg and ffprobe | Review MP4, delivery encode, and checks for frame rate, dimensions, duration, tracks and sync. Audio intelligibility and pacing still depend on a human or director review. |
+| Media storage and review | GitHub for repository records, plus a versioned space for large or restricted media | Select the media location for the commission. Verify another authorized participant can retrieve the exact source. Keep generated frames and caches outside the Git history. Git LFS is available in the current environment; remote capacity and access are a separate check. |
+
+The commission specifies the agreed frame rate, resolution, and audio format. Start by checking a short representative render and measuring time per frame. Prefer image sequences when rendering production shots so a partial render can resume. For heavy renders, use a machine with a measured configuration suitable for the job. The [Work documentation](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex) explains desktop access to local files; web Work does not directly use a local workstation's tools. Transfer the job through the manifest and versioned media when execution happens on another machine.
+
+## Verified in this environment
+
+- Blender 4.3.2 rendered one 128×72 frame in background with Cycles on the CPU. The installed build reported missing OpenImageDenoise support with denoising enabled. Disabling denoising allowed the test to pass. GPU availability, production speed, and render quality remain unverified.
+- FFmpeg 7.1.5 assembled the test frame with silent audio. ffprobe verified a one-second H.264 MP4 at 24 fps with AAC audio at 48 kHz.
+- Python 3.12.16, Inkscape 1.4, and Git LFS 3.6.1 were available. ElevenLabs returned Brazilian Portuguese animation voices without generating audio or spending credits.
+- The first representative scene should exercise an actual dialogue take, editorial timing, Blender and FFmpeg delivery, and recovery of the exact source and review versions from another session. Record elapsed and hands-on time separately.
+
+Tool references: [Blender background rendering](https://docs.blender.org/manual/pt/4.5/advanced/command_line/render.html), [Blender Video Sequencer](https://docs.blender.org/manual/en/latest/video_editing/), [ffprobe](https://ffmpeg.org/ffprobe.html), and [Eleven Music](https://elevenlabs.io/docs/overview/capabilities/music).

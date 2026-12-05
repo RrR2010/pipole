@@ -1,6 +1,6 @@
 # Director and executor charters
 
-All directors keep their series reference current, review the relevant episode inputs at kickoff, and write discipline-specific requirements into the scene brief. They commission executors with pinned inputs, review previews against the brief, and record acceptance or a specific change request. Series canon and shared standards change through the business director after affected disciplines have reviewed the impact.
+All directors keep their series reference current, review the relevant episode inputs at kickoff, and write discipline-specific requirements into the scene brief. They specify executor commissions with pinned inputs, review previews against the brief, and record acceptance or a specific change request. In Work, the business director launches executor sessions from those briefs under the [available delegation model](work-environment.md). Series canon and shared standards change through the business director after affected disciplines have reviewed the impact.
 
 | Director | Owns and maintains | Reviews and hands off | Execution roles they may commission |
 | --- | --- | --- | --- |
@@ -15,7 +15,7 @@ All directors keep their series reference current, review the relevant episode i
 
 - A director owns a decision domain and judges whether a delivery meets its purpose. An executor owns the commissioned output and proposes adjustments when a requirement is unclear or expensive.
 - Commission the smallest reviewable unit. A director should ask for a board, sample take, blocking pass, or low-cost render when that can answer an open question.
-- When specialist agents are available, commission the independent tasks concurrently. Keep dependent tasks waiting on an approved handoff. Claim shared Blender scenes, edit timelines, and registry entries for one writer at a time.
+- When specialist agents are available, the business director can launch independent briefs concurrently. Keep dependent tasks waiting on an approved handoff. Claim shared Blender scenes, edit timelines, and registry entries for one writer at a time.
 - Preserve identity and provenance. Use stable character, asset, scene, shot, line, cue, and task IDs. Record exact versions and rights information for anything reused or generated.
 - Prefer clear, actionable notes tied to a shot, line, cue, frame, or timecode. Resolve disagreements with a joint preview and bring business or creative tradeoffs to the business director.
 - Use the [handoff procedure](workflow.md) and [record templates](records.md) so another agent can resume the work.
