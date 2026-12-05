@@ -8,6 +8,8 @@ The first reusable hero prop is the flashlight. Its separate root, grip anchor, 
 
 The yard uses a reusable plaster wall, wooden stand, terracotta patio, entrance gate and seeded planters. A reverse render checks the entry path and gate. The gate can be posed for the boy's arrival when shot animation begins.
 
+The [recurring daytime 360° set](../../assets/environments/README.md) adds the porch, tangerine tree, garden and story props, with a vivid-color walkthrough. It is separate from this controlled dusk shadow study. Use this page for the EP-001 projection setup.
+
 ## Review sources
 
 - [V3 performance script](story-v3.md)

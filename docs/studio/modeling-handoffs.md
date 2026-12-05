@@ -12,6 +12,8 @@ The business director assigns the work and maintains the episode task index. Vis
 
 ## Visual references
 
+Use the [series visual guide](visual-guide.md) for palette, shape, story zones, and phone-size review. Treat a reference series as a readability benchmark, not a source of production assets.
+
 For a scene-level commission, visual direction supplies two to five consistent views of the same space. Include the main camera, a reverse or entrance view, and a material or prop detail when it affects the task. The brief identifies the review artifact and states which dimensions, axes and shot constraints are fixed. The executor checks the reference views before modeling and delivers a comparable scene render for review.
 
 ## Asset contract

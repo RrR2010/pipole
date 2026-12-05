@@ -11,4 +11,7 @@ The catalog records the current reusable 3D sources and modeling commissions. Ep
 | `yard_entry` | Environment | Approved for EP-001 | [Python builder](environments/yard_entry.py). Teal gate and short fence. Named `GateHinge` and `PathCenter` controls. |
 | `yard_planter` | Prop | Approved for EP-001 | [Python builder](props/yard_planter.py). Clay planter with repeatable seeded foliage. |
 
+| `yard_day_vivid` | Recurring location | Reviewed daytime study | [Rebuild guide](environments/README.md). 360° nature set, story zones, walkthrough controls, and vivid materials. The dusk EP-001 source is unchanged. |
+| `playroom` | Recurring location | Reviewed set study | [Python builder](environments/build_playroom.py). Independent interior for toys, crafts, and pretend play; modular railway and five review cameras. |
+
 The boy and puppy still use the episode's [prototype builders](../episodes/prototype-001/scenes/sc-010/build_animatic.py). The reusable yard assets are assembled in the [yard study](../episodes/ep-001/build_yard_study.py). The episode can continue to stage shots with these sources.

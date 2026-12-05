@@ -16,4 +16,6 @@ Blender is the basis for 3D production. The recurring production workflow should
 
 ## Production direction
 
+See the [visual guide](docs/studio/visual-guide.md) for the series style and the [location build guide](assets/environments/README.md) to open or regenerate the backyard and playroom in Blender.
+
 The [pilot master plan](docs/master-plan.md) translates this vision into pilot scope and discipline priorities. The [studio operating model](docs/studio/operating-model.md) defines how the business director, discipline directors, and production agents work together. [Agent instructions](AGENTS.md) are the entry point for any new assignment.
