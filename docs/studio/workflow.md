@@ -1,15 +1,26 @@
 # Production workflow
 
-Each stage has a versioned input, a visible exit criterion, and an accountable owner. Use the [record templates](records.md) to document them. The first run commissions one scene only.
+Richard proposes or brainstorms ideas and approves three integrated episode gates. The business director is the episode orchestrator and single point of contact. Directors and executors handle everything between those gates within the approved brief. A small commission may combine roles, not skip the decision or evidence. Keep the existing one-scene prototype scope until it is explicitly expanded.
 
-| Stage | Work and handoff | Exit decision |
+## The three gates
+
+| Gate | Richard reviews | What passes and what may start |
 | --- | --- | --- |
-| Foundation | Business director reviews vision, authority, director charters, gates, production records, folder conventions, and proposed resource limits with Richard. | Richard confirms the foundation before the business director commissions the prototype. |
-| Commission | Business director pins scope, objective, time and cost limits, deliverable, review date, and participating directors. For the prototype, pick a single scene that tests the duo, one discovery, and one audiovisual timing dependency. | Business director accepts the brief and opens assigned tasks. |
-| Scene design | Story director fixes the intent, actions, and line IDs. Visual proposes staging. Sound sketches performance and effects. Music proposes a cue or recommends silence. Editing combines timing. Production verifies deliverability. | Directors record a joint scene brief and settle dependencies before issuing executor tasks. |
-| Animatic and timing | Executors deliver boards or simple blocking and scratch voices against the brief. Editing assembles one timed preview. Directors review together. Use representative timing for any line, cue, or action that drives animation. | Business director accepts staging and locks the baseline for production. The package includes actual timings and records any placeholders. |
-| Production | Model, rig, animate, light, render, record dialogue, and produce audio as the commission requires. Directors review passes and publish accepted revisions. Lock final performance and cut timing before affected lip sync and final renders. | Discipline owners accept their outputs. Editor integrates only the revisions pinned in the manifest. |
-| Review and delivery | Editing and quality review the integrated scene or episode. Production records time, cost, blockers, and reuse. Business director delivers one review package to Richard. | Richard decides whether to proceed from prototype to full pilot, or whether to publish an episode. Record the decision against the reviewed revision. |
+| G1 · Story | Short PT-BR script, story beats, what the child should notice, and how the duo makes it visible. Include the proposed setting, duration and any scope or budget decision. | The story has one clear discovery, a playable payoff and a feasible scope. Pin the script revision and line IDs. Start set design, the reference board, scratch dialogue and blocking. No new production modeling or final audio is required for this gate. |
+| G2 · Animatic | A playable low-cost cut with the whole scene in context, proxy action and camera, scratch lines with representative timing, and intended music or silence. Link the source and disclose placeholders. | The audience can follow the setup, action and result; pacing, camera, audio timing and remaining gaps are acceptable. Pin the animatic, shot timing and affected lines/cues. Begin final modeling and refinement, rigging and animation, approved final voice and music work, and final lighting. Lock measured dialogue before affected lip sync and lock dependent timing before expensive renders. |
+| G3 · Final cut | One exact version of the edited video with final picture, mix and captions as applicable; include the quality and rights review, remaining exceptions and recommendation. | Creative and technical checks pass, or Richard explicitly accepts named exceptions. Record the accepted cut, audio and caption revisions. Record public release as a separate explicit decision in the same package; approval of a cut alone does not authorize publication or new spending. Unresolved rights or required technical delivery checks still block release. |
+
+Use the [gate record](records.md#gate-package-and-decision) for each gate. A director's acceptance, a completed task or a silent reviewer never substitutes for Richard's approval. If a gate needs revision, change only the affected package and dependencies, then present that gate again. Unaffected work may continue. Escalate outside a gate only for a required authorization, a material change to the agreed outcome or budget, or a blocker the team cannot resolve.
+
+## Run the episode in integrated units
+
+| Phase | Orchestrator's unit | Directors and executors do inside the unit |
+| --- | --- | --- |
+| Idea → G1 | An episode premise and short script | Story drafts the beats and PT-BR lines. Directors flag feasibility or timing dependencies. The orchestrator recommends one option and pins the inputs. |
+| G1 → G2 | A complete location for the needed shots and an integrated animatic | Visual inventories reusable assets, then approves a board of two to five coherent images and a practical layout before detailed modeling of new sets or props. Use inexpensive proxies to test the full location first. At the same time, sound can time a scratch read and music can sketch a motif or recommend silence. Editing assembles a single cut; directors inspect actions, pacing and continuity together. |
+| G2 → G3 | Production-ready picture and sound feeding one final cut | Visual leads the coordinated model, rig, animation and lighting passes. Dialogue and music can progress concurrently where timing allows. Edit integrates pinned deliverables, completes mix, compositing and captions, and runs a full viewing and technical check. The orchestrator resolves handoffs and reports only material tradeoffs. |
+
+Default commission size is a location, a sequence, an animatic, a coherent sound package, or an integrated cut. Break a unit out only for an independent owner or dependency, a genuinely hard hero asset, or an independently reviewable risk. A prop, render, or small fix is normally a checkpoint inside the director's unit, not another assignment for the orchestrator. Require an editable version and evidence in context. When resources are tight, return a simpler but complete unit before spending on one polished corner. See the [layout and board handoff](modeling-handoffs.md#visual-references) and [dispatch rules](task-management.md#dispatch-and-review).
 
 ## Handoffs and changes
 
@@ -23,10 +34,12 @@ For example, a revised spoken line keeps its line ID and receives a new text and
 
 ## Spoken dialogue with ElevenLabs
 
-The dialogue director owns the voice guide and approves a test take for each speaking character. An executor uses the available ElevenLabs integration for scoped generation from approved line text. For the first scene, confirm tool output, playback, retrieval, and the right to use the chosen voice before relying on it for final delivery. Music and sound effects have independent briefs and can use separately approved sources.
+The dialogue director owns the voice guide and approves a test take for each speaking character. An executor uses the available ElevenLabs integration for scoped generation from approved line text. For the first scene, confirm tool output, playback, retrieval, and voice usage rights before relying on it for final delivery. Before G2, use scratch reads or an authorized, bounded tool test; commit production takes only after G2 and within allowance. Music and sound effects have independent briefs and can use separately approved sources.
 
 For each accepted take, record character and line IDs, script revision, exact spoken text, voice reference, model and settings where available, date, usage or cost if available, source and rights, duration, and artifact revision. Keep credentials and restricted voice material out of the repository. Use a scratch take for staging where appropriate and flag it as temporary. When timing matters, pass the actual accepted audio and measured start, end, and pauses to editing and animation. Review pronunciation, emotion, and timing before the lip-sync and final-render handoff.
 
-## Prototype review package
+## First system trial
 
-Send Richard the playable scene, a brief statement of what it tested, director sign-offs or outstanding defects, human time and external usage, and a recommendation to continue, revise, or stop. Include the manifest revision and links to the editable source and approved artifacts. Use the outcome to decide the next commission. Capture reusable findings with their evidence and follow the [learning and maintenance process](operating-model.md#learning-and-maintenance) to adopt changes in studio references.
+Use a single scene to measure the workflow before automating it. A candidate when the playroom is available is the toy-train bridge: reuse the room, train and blocks where possible, and show why one bridge design works better in the story. It is an example, not a commissioned episode, and does not reopen EP-001.
+
+Record elapsed time, Richard's time and interruptions, model or external usage where available, repeated work, and whether each gate package arrived usable on the first pass. Track where a unit stopped being complete rather than treating the number of subtasks as progress. After G3, capture reusable findings through the [learning and maintenance process](operating-model.md#learning-and-maintenance).

@@ -14,6 +14,12 @@ The business director assigns the work and maintains the episode task index. Vis
 
 For a scene-level commission, visual direction supplies two to five consistent views of the same space. Include the main camera, a reverse or entrance view, and a material or prop detail when it affects the task. The brief identifies the review artifact and states which dimensions, axes and shot constraints are fixed. The executor checks the reference views before modeling and delivers a comparable scene render for review.
 
+After G1, visual direction reviews the asset catalog and owns or commissions a versioned board **before detailed modeling**. Generate coherent concept images when an authorized tool would clarify the look; reuse sufficient approved references or draw the missing views when appropriate. Use a common layout and palette to reconcile apparent differences across views. A loose moodboard is not a layout.
+
+Give the modeler the board and a practical drawing with approximate scale, paths, camera sides, contact points, and functional constraints such as a hinge swing or room for a character's hand. Name the reviewer, pinned inputs, and which assets are reuse, adjustment, or new. Record [reference provenance and review](records.md#reference-board-internal-visual-handoff). The director checks the views agree and the executor flags unresolved contradictions before investing in detail. This is an internal handoff, not an extra gate for Richard; low-cost proxies may be used to discover staging before the board is locked.
+
+For a new location, commission the whole playable set, including the requested reverse angles and a use/detail view. Keep it editable with temporarily simple detail before refining individual objects. Judge the pass in the scene by action, readable silhouettes and continuity. Isolate a prop only if it needs its own complex interaction, dependency or hero close-up. The full scene does not wait for cosmetic per-prop sign-offs.
+
 ## Asset contract
 
 - Use lower-case snake case for technical IDs and filenames. Examples are `flashlight`, `yard_projection_wall` and `flashlight_stand`. Keep the ID during revisions. Git tracks text revisions. A stored binary or preview can carry a suffix such as `flashlight_stand_v001.blend`.
