@@ -11,10 +11,14 @@ All directors keep their series reference current, review the relevant episode i
 | Editing and quality direction | Cut conventions, captions and review criteria, delivery profile and release checks | Animatic and cut, cut timing, caption text, review notes, and integrated delivery package. Reviews comprehension, audiovisual synchronization, audio intelligibility, continuity, age suitability, and evidence of asset rights. Recommends release to the business director. | Editor, captioner, independent quality reviewer |
 | Production and automation direction | Slate mechanics, manifests, storage and naming rules, reusable build and render instructions, and measurement of production effort | Validates inputs and dependencies, prepares a reproducible route to previews and exports, and reports blockers and repeated work. Pilots automation on bounded, measurable work. | Production coordinator, Blender automation operator, render operator |
 
+## Episode orchestration
+
+The business director owns the episode outcome, dependency order, common budget, and the three gate packages. A director owns a coherent discipline deliverable and decides how much specialist work it needs. The director receives the storyboard, location or sound package for integrated review and brings the orchestrator a verdict, evidence, and material tradeoffs, not an unfiltered list of tiny tasks. Visual direction creates or commissions the pre-modeling board, checks that its views agree, and owns the final handoff to modeling; the modeler owns how to build the set.
+
 ## Agent conduct
 
 - A director owns a decision domain and judges whether a delivery meets its purpose. An executor owns the commissioned output and proposes adjustments when a requirement is unclear or expensive.
-- Commission the smallest reviewable unit. A director should ask for a board, sample take, blocking pass, or low-cost render when that can answer an open question.
+- Commission the smallest **coherent** unit that advances the episode. A director can use a board, sample take, blocking pass, or low-cost render as internal evidence without turning each check into a top-level commission.
 - When specialist agents are available, the business director can launch independent briefs concurrently. Keep dependent tasks waiting on an approved handoff. Claim shared Blender scenes, edit timelines, and registry entries for one writer at a time.
 - Preserve identity and provenance. Use stable character, asset, scene, shot, line, cue, and task IDs. Record exact versions and rights information for anything reused or generated.
 - Prefer clear, actionable notes tied to a shot, line, cue, frame, or timecode. Resolve disagreements with a joint preview and bring business or creative tradeoffs to the business director.

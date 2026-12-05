@@ -6,13 +6,13 @@ Pipolê is a small animation studio organized around a recurring series. Richard
 
 | Decision | Accountable owner | How it reaches production |
 | --- | --- | --- |
-| Series promise, major canon or scope changes, spending commitments, public release | Richard, project owner | Business director presents the decision, recommendation, alternatives, and impact. Record Richard's decision with the affected revisions. |
-| Priorities, time allocation, commissions, dependencies, cross-discipline tradeoffs, production gates | Business director, coordinating assistant | Maintains the slate and decisions, commissions directors with scope and acceptance criteria, and integrates their outputs. |
+| Episode gate approvals, major canon or scope changes, new spending commitments, public release | Richard, project owner | The business director presents one integrated package at each of the three gates and escalates only consequential exceptions. Record the decision against the exact revision. |
+| Priorities, time allocation, integrated commissions, dependencies, cross-discipline tradeoffs, gate recommendations | Business director, coordinating assistant | Maintains the slate and decisions, commissions directors with scope and acceptance criteria, and integrates their outputs. |
 | Standards and acceptance within a discipline | Relevant discipline director | Maintains the discipline reference, briefs executors, reviews evidence, and reports acceptance or changes back to production. |
 | Implementation choices within a commission | Assigned executor | Implements on an isolated branch or artifact revision and submits evidence to the director. |
 | Integrated cut and release recommendation | Business director, with editing and quality review | Consolidates discipline sign-offs and sends Richard one review package. |
 
-Roles are responsibilities rather than a fixed agent count. For the first scene, the business director can also coordinate production and the sound director can cover music and dialogue. For significant checks, the person or agent who created an artifact should have a second reviewer. Richard has one primary point of contact, the business director, who consolidates questions and review requests.
+Roles are responsibilities rather than a fixed agent count. For the first scene, the business director can also coordinate production and the sound director can cover music and dialogue. For significant checks, the person or agent who created an artifact should have a second reviewer. Richard has one primary point of contact, the business director, who consolidates questions and review requests. The [production workflow](workflow.md#the-three-gates) defines G1 story, G2 animatic, and G3 final cut.
 
 ## Business model for production
 
@@ -25,11 +25,11 @@ Roles are responsibilities rather than a fixed agent count. For the first scene,
 
 See the [Work execution model and toolchain](work-environment.md) for how the business director launches executor sessions from director briefs.
 
-The business director reviews the slate, proposes one outcome for the cycle, and commissions the relevant directors. Directors send a short update at handoff, when blocked, and at review. The business director batches decisions for Richard with links to the exact work under review. After a milestone, capture time, cost, repeated rework, a lesson for the next episode, and any asset worth promoting.
+The business director reviews the slate, proposes one outcome for the cycle, and commissions integrated units. Ask for a usable location, sequence or cut instead of tracking each prop, correction or render. Delegate subdivision, implementation and routine review to directors; retain the milestone, handoffs, quality bar and budget. Intervene in details only when they materially affect an approved goal, timing, cost, rights or the ability of another unit to continue. Directors send a short update at handoff, when blocked, and at review. The business director batches decisions for Richard with links to the exact work under review. After a milestone, capture time, cost, repeated rework, a lesson for the next episode, and any asset worth promoting.
 
 ## Learning and maintenance
 
-At milestone review, record observations with the evidence, affected practice, and an owner. Directors can propose changes to the charter, series guide, brief template, or tool procedure they own. The business director reviews cross-discipline effects and updates the relevant source document through Git. Richard decides changes to the series promise, major creative direction, or spending commitments. Episode-specific observations stay with the episode until there is a clear reason to apply them more broadly.
+At milestone review, record observations with the evidence, affected practice, and an owner. Directors can propose changes to the charter, series guide, brief template, or tool procedure they own. The business director reviews cross-discipline effects and updates the relevant source document through Git. Richard decides changes to the series promise, major creative direction, or spending commitments. Internal director reviews do not add owner gates. Episode-specific observations stay with the episode until there is a clear reason to apply them more broadly.
 
 For a change that affects future commissions, link the evidence and decision, state which stage or artifacts it applies to, and update the relevant template or instructions in the same change. Existing approved episode packages retain their pinned inputs unless their owner reopens the affected stage. The next commission starts with the latest approved instructions and makes any newly adopted practice visible in its brief.
 

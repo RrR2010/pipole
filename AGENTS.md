@@ -7,6 +7,7 @@ Start with the [channel vision](README.md), the [pilot master plan](docs/master-
 - Review or modify only the assigned work. Report conflicting input versions, blocked dependencies, and scope changes to the task owner. Submit series-wide changes through the owning director and business director.
 - Keep dialogue, lyrics, captions, and performance copy in Brazilian Portuguese. Write repository operating documents, agent instructions, code, and comments in English.
 - Record the output version, review evidence, source or license references, open issues, and receiving role before handing off. Shared files have one owner at a time.
+- Orchestrate integrated units (location, sequence, animatic, sound package, or cut). Directors own subdivisions, reference-board review and routine fixes. Richard approves the three episode gates in the production workflow; do not add owner check-ins for individual props or internal sign-offs.
 - Keep credentials local to the authorized environment. Use approved media storage for files that do not belong in the public repository. Publication requires Richard's explicit release decision.
 - Use the [Work execution model](docs/studio/work-environment.md) for agent dispatch and tool choice. Record reusable lessons and propose changes through the owning director with evidence before treating them as studio practice.
 - Current phase: one-scene prototype. Start from the active production commission and its episode queue.

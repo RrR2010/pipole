@@ -33,8 +33,8 @@ Follow the [series visual guide](studio/visual-guide.md): build vivid color thro
 
 - Use the approved episode brief and timed script to generate repeatable production inputs. Keep scene and asset versions traceable in the repository.
 - Automate repeatable setup, render, and export steps as they prove useful. Prepare a short preview for creative review before the full render.
-- Keep approval of the character concepts, script, animatic, and release with the project direction. Record hands-on time and the changes needed for a second episode.
-- Delegate modeling once the visual brief and pilot actions are defined and the audio approach has established any facial performance requirements. The assignment includes source files and preview tests for the actions needed by the pilot.
+- Richard approves the story, animatic, and final cut at the [three production gates](studio/workflow.md#the-three-gates). Directors handle routine design and executor reviews between gates; take a major canon decision or new spending commitment to Richard and obtain explicit authorization before public release. Record hands-on time and the changes needed for a second episode.
+- Commission integrated scenes and locations. Before detailed modeling, the visual director supplies a coherent reference board, scale/acting layout, pinned sources, and checks for the actual actions. Test staging with reusable assets or proxies; refine the full unit after the animatic gate.
 
 ## Cast direction
 

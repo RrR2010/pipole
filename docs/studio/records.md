@@ -25,7 +25,7 @@ episodes/
     tasks.md                     Live index of work, dependencies, and review status
     tasks/                       Briefs and handoffs for episode-wide tasks
     manifest.md                  Accepted revisions and package status
-    decisions.md                 Episode-specific decisions and their effects
+    decisions.md                 Gate verdicts, episode decisions and their effects
     script.md                    Beats, dialogue, and line IDs
     scenes/
       <scene-id>/
@@ -57,6 +57,20 @@ Use the fields below as copyable Markdown structures. One record may serve sever
 - Line IDs and verbatim text, cue IDs, audience response pause, and dependencies between picture and audio
 - Preview criteria and acceptance conditions, including dependencies that can be deferred to later passes
 
+### Reference board (internal visual handoff)
+
+- Board ID and revision, location and shot IDs, owner/reviewer, and the pinned script and visual references
+- Two to five coherent views of the same proposal: main angle, reverse or alternate angle, and detail views where needed. Use newly generated images, sketches, or suitable approved examples; record origin and intended use.
+- One practical layout with scale, character paths and camera directions. Annotate moving parts, grips, contact points, clearances, and what must stay fixed across views. Note any image-to-image inconsistencies resolved before dispatch.
+- Inventory of what to reuse, what changes, what to build, and what can remain a proxy. Link the approved board and layout to the modeler's brief. Keep restricted media references in the authorized review surface.
+
+### Gate package and decision
+
+- Episode ID, gate ID (G1, G2, or G3), manifest/package revision, date, and exact artifact links. Include one viewing link or primary artifact and a short recommendation.
+- What changed, what the gate is testing, director/quality verdicts, known exceptions or placeholders, and any scope, timing, rights or cost impact Richard must decide.
+- Richard's verdict: approved, revise, or stop. Record it against the reviewed revision in the episode decision record; list the work unblocked or the specific paths affected by revision. Pending feedback does not authorize passing the gate.
+- For G3, record the approved cut, audio and caption versions. Record release separately in the same package if Richard explicitly authorizes it, including destination. If not, mark release not authorized.
+
 ### Commission and handoff
 
 - Task ID and commissioning director
@@ -73,7 +87,7 @@ One row per unit consumed by production or review.
 | --- | --- | --- | --- | --- |
 | Scene, cut, asset, take, cue, or delivery | Responsible role | Exact approved sources | Commit, artifact version, or checksum | Reviewer, date, and result |
 
-Include package ID and revision, latest integrated preview, next gate, open blockers, and cumulative hands-on time and external usage. The manifest owner publishes a new package revision when any pinned input changes.
+Include package ID and revision, latest integrated preview, next gate, open blockers, and cumulative hands-on time and external usage. Record the latest gate decision and its package revision; the queue tracks internal units, not Richard's approval. The manifest owner publishes a new package revision when any pinned input changes.
 
 ### Decision record
 
