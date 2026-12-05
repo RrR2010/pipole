@@ -3,7 +3,7 @@
 Start with the [channel vision](README.md), the [pilot master plan](docs/master-plan.md), and the [studio operating model](docs/studio/operating-model.md). Use the [role charters](docs/studio/roles.md), [production workflow](docs/studio/workflow.md), and [production records](docs/studio/records.md) for the current assignment.
 
 - Work under an explicit commission. Identify your role, task ID, episode or studio scope, pinned inputs, owned paths, reviewer, and acceptance criteria before editing.
-- Read the episode manifest, related scene brief, current decision log, and relevant approved series references. The repository and its linked artifact revisions carry continuity across sessions.
+- Read the [episode task index](docs/studio/task-management.md), manifest, related scene brief, current decision log, and relevant approved series references. The repository and its linked artifact revisions carry continuity across sessions.
 - Review or modify only the assigned work. Report conflicting input versions, blocked dependencies, and scope changes to the task owner. Submit series-wide changes through the owning director and business director.
 - Keep dialogue, lyrics, captions, and performance copy in Brazilian Portuguese. Write repository operating documents, agent instructions, code, and comments in English.
 - Record the output version, review evidence, source or license references, open issues, and receiving role before handing off. Shared files have one owner at a time.

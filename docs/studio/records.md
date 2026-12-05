@@ -21,6 +21,8 @@ library/
 episodes/
   <episode-id>/
     brief.md                     Scope, intent, budget, and delivery criteria
+    tasks.md                     Live index of work, dependencies, and review status
+    tasks/                       Briefs and handoffs for episode-wide tasks
     manifest.md                  Accepted revisions and package status
     decisions.md                 Episode-specific decisions and their effects
     script.md                    Beats, dialogue, and line IDs
@@ -59,16 +61,16 @@ Use the fields below as copyable Markdown structures. One record may serve sever
 - Task ID and commissioning director
 - Assigned role, scope and owned paths, pinned inputs, dependencies, and receiver
 - Deliverables and acceptance evidence, authorized tools and allowance, and due date
-- Status, output revision and link, changes since previous pass, review evidence, cost or generation usage, and blockers
+- Output revision and link, changes since previous pass, review evidence, cost or generation usage, and blockers. Keep live status in the [episode task index](task-management.md).
 - Reviewer verdict, date, and specific changes or accepted version
 
 ### Manifest
 
 One row per unit consumed by production or review.
 
-| Scope and artifact ID | Owner | Status | Input revisions | Output revision and location | Review result and decision link |
-| --- | --- | --- | --- | --- | --- |
-| Scene, cut, asset, take, cue, or delivery | Responsible role | Workflow status | Exact approved sources | Commit, artifact version, or checksum | Reviewer, date, and result |
+| Scope and artifact ID | Owner | Input revisions | Accepted revision and location | Review result and decision link |
+| --- | --- | --- | --- | --- |
+| Scene, cut, asset, take, cue, or delivery | Responsible role | Exact approved sources | Commit, artifact version, or checksum | Reviewer, date, and result |
 
 Include package ID and revision, latest integrated preview, next gate, open blockers, and cumulative hands-on time and external usage. The manifest owner publishes a new package revision when any pinned input changes.
 

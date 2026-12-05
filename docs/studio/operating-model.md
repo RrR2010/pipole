@@ -35,7 +35,7 @@ For a change that affects future commissions, link the evidence and decision, st
 
 ## Persistent studio memory
 
-The series references carry creative canon. The slate tracks planned work. Decision logs record why a choice was made, who made it, and which revisions it affects. Task briefs and handoffs carry work between agents. The episode manifest binds the accepted versions into a single reviewable package. Chat and notifications are useful coordination channels; consequential instructions and approvals are transcribed into the project records before downstream work relies on them.
+The series references carry creative canon. The slate tracks planned productions. The [episode queue](task-management.md) tracks assignments, ownership, dependencies, and review state. Decision logs record why a choice was made, who made it, and which revisions it affects. Task briefs and handoffs carry work between agents. The episode manifest binds the accepted versions into a single reviewable package. Chat and notifications are useful coordination channels; consequential instructions and approvals are transcribed into the project records before downstream work relies on them.
 
 Start a new agent session from the role charter, the commission, the matching series references, the relevant episode or scene folder, and the latest decision or handoff. An agent may resume the same role in a later session through those records. Pending tasks survive session end. Running a session again uses the recorded task state and output revisions to avoid duplicate work or generation.
 
