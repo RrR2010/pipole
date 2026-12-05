@@ -1,6 +1,6 @@
-# Prototype 001 · Review package v003
+# Prototype 001 · Review package v004
 
-Status: ready for Richard's review. This is a 12-second review animatic with original placeholder character geometry, timed PT-BR captions for the child's lines, and scratch effects. The puppy has no spoken dialogue. The source generates real directional light and shadow in Blender.
+Status: Richard validated the animation approach and pacing on v003. This is a 12-second review animatic with original placeholder character geometry, timed PT-BR captions for the child's lines, and scratch effects. The puppy has no spoken dialogue. The source generates real directional light and shadow in Blender.
 
 | Artifact | Accepted input | Source or evidence |
 | --- | --- | --- |
@@ -16,3 +16,5 @@ The [revision brief](scenes/sc-010/tasks/task-070.md) covers the local finishing
 The v002 review render took 111.3 seconds in Work while other checks were running. The 240 intermediate PNGs occupied approximately 52 MiB and the review MP4 was 282,143 bytes. Three 1920 × 1080 reference stills at 32 samples took 58.5 seconds combined. A reduced-resolution run exercised all 480 frames of the final profile at 24 fps with an optional audio stem. The full 1080p movie render and execution on Windows remain unverified.
 
 Richard’s v002 review led to a distinct gaze hold before the recoil and a 40% shorter cut. Both caption intervals retain their original reading time. The [pacing notes](../../docs/studio/work-environment.md#pacing-a-one-minute-story) state the working timing ranges.
+
+The v004 character pass gives the boy a short haircut with an open forehead and small visible ears. Richard approved the prototype approach based on v003. The character adjustment is ready for visual review.

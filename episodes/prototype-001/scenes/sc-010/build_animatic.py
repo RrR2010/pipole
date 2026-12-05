@@ -174,9 +174,10 @@ def child() -> None:
         ellipsoid(f"Child shoe {side}", root, (side * 0.17, -0.105, 0.13), (0.14, 0.21, 0.13), shoe)
     head = group("Child · gaze", (0, -0.03, 1.38), root)
     ellipsoid("Child face", head, (0, -0.01, 0.29), (0.38, 0.32, 0.43), skin)
-    ellipsoid("Child hair cap", head, (0, 0.051, 0.42), (0.384, 0.325, 0.34), hair)
-    ellipsoid("Child fringe", head, (-0.10, -0.22, 0.49), (0.245, 0.153, 0.17), hair, (0, -20, -10))
+    ellipsoid("Boy short haircut", head, (0, 0.045, 0.473), (0.378, 0.324, 0.286), hair)
     for side in (-1, 1):
+        ellipsoid(f"Boy ear {side}", head, (side * 0.342, 0.025, 0.27),
+                  (0.076, 0.083, 0.111), skin)
         ellipsoid(f"Child eye {side}", head, (0.139 * side, -0.296, 0.292),
                   (0.041, 0.032, 0.052), eye)
     ellipsoid("Child nose", head, (0, -0.333, 0.235), (0.054, 0.067, 0.06), skin)
