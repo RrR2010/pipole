@@ -39,3 +39,12 @@ Tool references: [Blender background rendering](https://docs.blender.org/manual/
 Use one editable scene and shared shot timings for the Work preview, reference stills, and local master. Review the movement at playback speed and inspect a few representative poses at full resolution. Check planted paws against a fixed ground feature, pause on the first reaction, and watch whether the puppy's gaze and posture identify what surprised it. A high-resolution still can reveal lighting or model issues while the preview reveals sliding and timing.
 
 The episode's [render instructions](../../episodes/prototype-001/scenes/sc-010/RENDER.md) specify how to rebuild the scene, render, create the scratch sound bed, and assemble the review cut or master on a local machine. Record actual dimensions, frame rate, elapsed time and file sizes with the revision. Use measured output to choose the next production profile.
+
+## Pacing a one-minute story
+
+Use about 5–8 seconds to establish the situation, 35–42 seconds for attempts and discovery, and 8–12 seconds for the payoff. These ranges are starting points. Use the sixty-second cut as the budget and move time toward the beat that deserves it.
+
+- Give each action a readable cause, then a reaction. Let the gaze land and hold for roughly a quarter second before the recoil. Give the biggest pose a short hold so the audience can read it.
+- Use 3–6 seconds as a first pass for a shot with one beat. Keep the angle across several beats when viewers need to compare positions or see the full cause and effect. Cut when a new angle can reveal information or redirect attention.
+- Keep ordinary glances and weight shifts small. Use sharper timing and a larger silhouette change for a surprise, a jump, or the payoff. Give each action a short preparation and a clear landing or settle.
+- Spend pauses on reading, anticipation, or a chance to answer. Review at playback speed once without sound and once with sound. Check whether the intended action leads the eye before changing the camera.

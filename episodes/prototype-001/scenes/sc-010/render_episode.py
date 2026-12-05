@@ -15,10 +15,10 @@ import subprocess
 import sys
 from time import perf_counter
 
+from timing import DURATION, FPS as EDIT_FPS, edit_time
+
 SCENE = Path(__file__).resolve().parent
-EDIT_FPS = 24
-DURATION = 20
-STILL_FRAMES = (117, 356, 433)
+STILL_FRAMES = tuple(round(edit_time(second) * EDIT_FPS) + 1 for second in (4.79, 14.82, 18.0))
 
 
 @dataclass(frozen=True)

@@ -21,3 +21,15 @@ Working title: **A sombra pulou?** One fixed shot gives the puppy and its full g
 The picture follows the hop from the accepted story handoff. The animatic uses timed PT-BR text and scratch effects with no music. Review the picture once muted for the visual test. Later speech and music may be tested against the approved timing.
 
 Revision v002 replaces the opening entrance with planted feet and the sideways test with a sideways hop. The first surprise reaches its peak around 4.8 seconds. The puppy holds the pose before looking back toward the shadow.
+
+## Revision v003 · Twelve-second cut
+
+| Time | Beat |
+| --- | --- |
+| 0–1.32 s | The puppy spots the shadow, lowers its gaze, and holds the target before reacting. |
+| 1.32–2.23 s | A quick recoil, ears up, then a return to looking. |
+| 2.23–4.48 s | First caption and waking curiosity, ending in a short sideways hop. |
+| 4.48–9.24 s | Second caption, guessing pause, and vertical hop with shadow visible. |
+| 9.24–12 s | Landing, bow, and play. |
+
+The edit compresses the setup and dead time around actions while preserving the two caption durations. Keep the same fixed angle for the timing comparison.

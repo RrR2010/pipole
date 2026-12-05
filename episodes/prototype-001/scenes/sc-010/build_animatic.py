@@ -5,10 +5,12 @@ import math
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from timing import DURATION, FPS, edit_time
+
 import bpy
 from mathutils import Vector
 
-FPS = 24
 Vec3 = tuple[float, float, float]
 
 
@@ -58,7 +60,7 @@ def keys(obj: bpy.types.Object, track: str, points: list[tuple[float, Vec3]]) ->
         if track == "rotation_euler":
             values = tuple(math.radians(value) for value in values)
         setattr(obj, track, values)
-        obj.keyframe_insert(track, frame=round(second * FPS) + 1)
+        obj.keyframe_insert(track, frame=round(edit_time(second) * FPS) + 1)
     for curve in obj.animation_data.action.fcurves:
         for point in curve.keyframe_points:
             point.handle_left_type = "AUTO_CLAMPED"
@@ -126,8 +128,8 @@ def puppy() -> None:
         (15.25, (0.83, -0.09, 0)),
     ])
     keys(head, "rotation_euler", [
-        (0, (0, 0, 0)), (3.80, (0, 0, 0)), (4.46, (16, -8, 25)),
-        (4.60, (18, -8, 26)), (4.79, (-22, -8, 10)),
+        (0, (0, 0, 0)), (3.80, (0, 0, 0)), (4.46, (32, 0, 58)),
+        (4.60, (32, 0, 58)), (4.79, (-22, -8, 10)),
         (5.26, (-22, -8, 10)), (5.70, (12, -8, 41)), (6.61, (18, -17, 45)),
         (7.42, (18, -17, 45)), (7.83, (-2, 0, 27)), (8.34, (20, -9, 44)),
         (9.25, (14, 13, 48)), (10.92, (14, 13, 48)), (11.44, (2, -4, -26)),
@@ -213,7 +215,7 @@ def build(width: int, output: Path, samples: int) -> None:
     scene.cycles.max_bounces = 1
     scene.cycles.diffuse_bounces = 0
     scene.render.fps = FPS
-    scene.frame_start, scene.frame_end, scene.frame_step = 1, 480, 2
+    scene.frame_start, scene.frame_end, scene.frame_step = 1, DURATION * FPS, 2
     scene.render.resolution_x, scene.render.resolution_y = width, width * 9 // 16
     scene.render.resolution_percentage = 100
     scene.render.image_settings.file_format = "PNG"
@@ -247,11 +249,11 @@ def build(width: int, output: Path, samples: int) -> None:
     camera.data.ortho_scale = 7.45
     aim(camera, (0.42, 0.06, 0.80))
     scene.camera = camera
-    for second, name in [(0, "Planted Setup"), (4.60, "Startle"), (5.26, "Inspect"),
+    for second, name in [(0, "Planted Setup"), (4.46, "Gaze Reaches Shadow"), (4.60, "Startle"), (5.26, "Inspect"),
                          (5.8, "Line 010"), (7.58, "Side Hop Takeoff"), (8.08, "Side Hop Contact"),
                          (11.2, "Line 020"), (14.43, "Takeoff"),
                          (15.25, "Hop Contact"), (16.95, "Play Bow")]:
-        scene.timeline_markers.new(name, frame=round(second * FPS) + 1)
+        scene.timeline_markers.new(name, frame=round(edit_time(second) * FPS) + 1)
     scene.frame_set(1)
 
 

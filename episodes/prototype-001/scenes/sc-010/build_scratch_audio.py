@@ -10,8 +10,10 @@ import random
 import struct
 import wave
 
+from timing import DURATION, FPS, edit_time
+
 SAMPLE_RATE = 48_000
-DURATION = 20.0
+
 
 
 @dataclass(frozen=True)
@@ -35,7 +37,7 @@ CUES = (
 def render_cue(samples: bytearray, cue: Cue, seed: int) -> None:
     """Write a short filtered noise pulse with a pitched body over silence."""
     noise = random.Random(seed)
-    start = round(cue.start * SAMPLE_RATE)
+    start = round(edit_time(cue.start) * FPS) * SAMPLE_RATE // FPS
     length = round(cue.duration * SAMPLE_RATE)
     filtered_noise = 0.0
     for index in range(length):
@@ -51,7 +53,7 @@ def render_cue(samples: bytearray, cue: Cue, seed: int) -> None:
 
 
 def main() -> None:
-    """Write a complete 20-second scratch effect stem to the requested path."""
+    """Write a complete scene-length scratch effect stem to the requested path."""
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("output", type=Path, help="Destination WAV path.")
     args = parser.parse_args()

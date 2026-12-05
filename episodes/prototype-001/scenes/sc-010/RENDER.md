@@ -8,9 +8,9 @@ Requirements: Python 3.10 or later and Blender 4.3.2 or a compatible build. Vide
 | --- | --- | --- |
 | `preview` | 640×360, 12 fps, 8 samples | Editable `scene.blend`, frame sequence, scratch audio, subtitle source, and `animatic.mp4` |
 | `final` | 1920×1080, 24 fps, 24 samples | Same format at full resolution and cadence |
-| `stills` | 1920×1080, 32 samples | Editable `scene.blend` and three PNGs at frames 117, 356, and 433, showing discovery, airborne test, and play bow |
+| `stills` | 1920×1080, 32 samples | Editable `scene.blend` and three PNGs at frames 37, 215, and 261, showing discovery, airborne test, and play bow |
 
-Both video presets are 20 seconds with picture, scratch effects, and burned-in PT-BR captions. The child is represented by captions and the puppy has no spoken dialogue. Final refers to render quality for this scene.
+Both video presets are 12 seconds with picture, scratch effects, and burned-in PT-BR captions. The child is represented by captions and the puppy has no spoken dialogue. Final refers to render quality for this scene.
 
 ## Downloadable review bundle
 
@@ -37,7 +37,7 @@ On Linux or macOS, replace `py -3` with `python3` and use an appropriate output 
 python3 episodes/prototype-001/scenes/sc-010/render_episode.py preview --output /tmp/pipole-preview
 ```
 
-For a mixed preview, supply synchronized, full-length 20-second WAV tracks at 48 kHz using `--dialogue`, `--music`, or both. Tracks can be mono or stereo and must start at the first video frame. The runner mixes them with the scratch effects and applies an output peak limiter. Supply stems at the intended mix levels. Captions stay visible with a dialogue stem.
+For a mixed preview, supply synchronized, full-length 12-second WAV tracks at 48 kHz using `--dialogue`, `--music`, or both. Tracks can be mono or stereo and must start at the first video frame. The runner mixes them with the scratch effects and applies an output peak limiter. Supply stems at the intended mix levels. Captions stay visible with a dialogue stem.
 
 ```powershell
 py -3 "$scene/render_episode.py" preview --output "$env:TEMP/Pipole Mixed Review" --dialogue 'C:\Pipole Audio\dialogue.wav' --music 'C:\Pipole Audio\music.wav'
