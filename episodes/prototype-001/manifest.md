@@ -12,3 +12,5 @@ Status: ready for Richard's review. This is a 20-second review animatic with ori
 Richard's v001 review led to a stationary opening, a sudden recoil and ear lift, a held pose, and a single inspection glance. The puppy changes position during airborne motion. Four paw positions were checked across each support interval. The camera is closer and lower. A fixed sun and fill preserve a cast shadow with reduced noise. The review version still uses proxy characters and captioned dialogue.
 
 The [revision brief](scenes/sc-010/tasks/task-070.md) covers the local finishing workflow. The v001 sources and delivery records can be recovered from Git revision b513eba.
+
+The 640 × 360 review render took 111.3 seconds in Work while other checks were running. The 240 intermediate PNGs occupied approximately 52 MiB and the review MP4 was 282,143 bytes. Three 1920 × 1080 reference stills at 32 samples took 58.5 seconds combined. A reduced-resolution run exercised all 480 frames of the final profile at 24 fps with an optional audio stem. The full 1080p movie render and execution on Windows remain unverified.
