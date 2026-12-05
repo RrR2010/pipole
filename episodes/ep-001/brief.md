@@ -1,5 +1,6 @@
 # Episode 001 · O cachorro gigante
 
+The latest planning pass is the [V3 staging script](story-v3.md) and [yard design](yard-design.md). The camera cut below documents the V2 animatic.
 Richard approved the flashlight story and gave the episode room to run beyond one minute. The first camera test ran 66 seconds. Richard asked for shorter holds, walking in place of jumps, purposeful interaction with the flashlight, and clearer flashlight and tail silhouettes. The second cut runs 47 seconds. The [performance script](performance-script.md) governs shot timing, dialogue, expressions, and sound cues.
 
 | Time | Shot | What the viewer should see |
