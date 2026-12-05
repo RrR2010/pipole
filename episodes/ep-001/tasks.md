@@ -4,3 +4,4 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | task-010 | Reusable projection wall and flashlight stand | Modeling executor | Visual director | Yard design and existing flashlight | accepted | [Modeling brief](tasks/task-010-model-yard-wall-and-stand.md) |
 | task-020 | Patio, gate, planters and yard assembly | Modeling executor · GPT-6.2 Astra | Visual director | Task 010 and concept sheet | accepted | [Modeling brief](tasks/task-020-model-the-backyard.md) |
+| task-030 | Integrated V3.3 animatic (picture, scratch dialogue, original refrain and closing) | Business director | Richard at G2 | Tasks 010/020 and V3 staging | accepted | [Gate decision and evidence](decisions.md#g2--animatic-v33) |

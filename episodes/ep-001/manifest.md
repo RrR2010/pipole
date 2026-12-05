@@ -1,6 +1,6 @@
 # EP-001 · Production manifest
 
-The V2 animatic remains the timed camera reference. The [V3 staging script](story-v3.md) and [yard study](yard-design.md) govern the current environment pass. The yard study is an editable Blender proof with near, far and switch-detail frames.
+The [V3.3 animatic](story-v3.3.md) is the accepted Gate 2 baseline ([decision](decisions.md#g2--animatic-v33)). The [rebuild guide](animatic/README.md) regenerates its editable scene, guide sound, and captions. The V2 cut and V3 script remain historical staging references. The approved dusk [yard study](yard-design.md) remains the source of the physical projection setup; the separate daytime walkthrough never replaces that source.
 
 | Asset | Episode use | Build source |
 | --- | --- | --- |
