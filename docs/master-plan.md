@@ -34,6 +34,8 @@ The general plan sets the pilot scope and acceptance criteria. The plans below t
 - Keep approval of the character concepts, script, animatic, and release with the project direction. Record hands-on time and the changes needed for a second episode.
 - Delegate modeling once the visual brief and pilot actions are defined and the audio approach has established any facial performance requirements. The assignment includes source files and preview tests for the actions needed by the pilot.
 
-## Open creative decision
+## Cast direction
 
-The duo's identity and home setting come next. Choose the type of character first, then test the pair in a short scene before committing to names, proportions, voice casting, or modeling.
+The recurring duo will be recognizable animals with cartoon styling. Preserve each animal's recognizable features in its silhouette and movement while exaggerating expressions and comic reactions.
+
+A capybara and a frog are the first pairing to explore, with a yard as a possible recurring setting. The pairing and setting are proposals. Test how the characters play together in a short scene before committing to species, names, proportions, voice casting, or modeling.
