@@ -60,3 +60,13 @@ python3 episodes/ep-001/production/prepare_delivery_audio.py \
 The script checks track lengths and silence in the dialogue, vocals and instrumental during the ambience hold. It writes a 48 kHz 24-bit stereo PCM review mix.
 
 Final voice performances, complete rendered picture, and final cut remain to be delivered for Gate 3.
+
+## Render the audio proof locally in Full HD
+
+Use Blender 5.2 LTS, Python 3.11 or later, and FFmpeg with H.264 support. Open the separately shared `Pipole_EP001_Prova_de_Audio.blend` as the source. It includes the replacement character rigs and three packed sequencer tracks for dialogue, the complete song, and yard ambience with effects. The generated audio assets are distributed with the scene and kept out of Git.
+
+```bash
+python episodes/ep-001/production/render_with_audio.py /path/to/Pipole_EP001_Prova_de_Audio.blend --output build/ep001_fhd
+```
+
+Pass `--blender` or `--ffmpeg` with absolute executable paths if they are unavailable on PATH. The script renders the scene at 1920 × 1080 and 24 fps, mixes the packed tracks into stereo `mix.wav`, and encodes `Pipole_EP001_FHD.mp4`. Rerun the same command to resume the PNG sequence. Use a new output directory when changing the source scene or sample count.
