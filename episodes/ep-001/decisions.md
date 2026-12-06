@@ -3,7 +3,7 @@
 ## G1 reopened · Editorial revision
 
 - Owner: Richard. Authorized on 2026-12-06 (São Paulo) by the [story-first studio commission](../../production/decisions/004-story-first-editorial-direction.md).
-- Current gate: revised [G1 v4 proposal](story-g1-v4.md) awaiting Richard. The V3.3 G2 approval below remains valid evidence for that historical revision. It does not advance the new story to G2.
+- Richard approved the revised [G1 v4 screenplay](story-g1-v4.md) on 2026-12-06 (São Paulo) and commissioned the animatic. Scope is reversible blocking and scratch sound for the G2 review. The prior V3.3 G2 approval applies only to that historical revision.
 - Pause V3.3-specific finishing: inherited shot timing and performance retarget, dialogue/take selection, lip sync, long refrain, production mix/captions, lighting/export queues and final cut. Draft [PR #4](https://github.com/RrR2010/pipole/pull/4) at `3dec5764ceb62f515225cfc59ac706d0ba6eb263` is a historical picture/sound and toolchain reference for this commission. The new cut requires new G2 and G3 decisions.
 - Reuse accepted location/assets, prototype performance evidence and build/render tests as appropriate. The release model and rights dependency below still applies. Retain private renders, mixes and Godot exports with their original versions.
 - Receiver: Richard for G1; the Business Director re-commissions only the affected units after the relevant approval.
