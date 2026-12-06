@@ -1,6 +1,6 @@
 # EP-001 · Production manifest
 
-The [V3.3 animatic](story-v3.3.md) is the accepted Gate 2 baseline ([decision](decisions.md#g2--animatic-v33)). The [rebuild guide](animatic/README.md) regenerates its editable scene, guide sound, and captions. The V2 cut and V3 script remain historical staging references. The approved dusk [yard study](yard-design.md) remains the source of the physical projection setup; the separate daytime walkthrough never replaces that source.
+Current package: [G1 v4 story proposal](story-g1-v4.md), pending owner approval after [reopening](decisions.md#g1-reopened--editorial-revision). The [V3.3 animatic](story-v3.3.md) remains the historical accepted Gate 2 baseline ([decision](decisions.md#g2--animatic-v33)). The [rebuild guide](animatic/README.md) regenerates its editable scene, guide sound, and captions. The V2 cut and V3 script remain historical staging references. The approved dusk [yard study](yard-design.md) remains the source of the physical projection setup; the separate daytime walkthrough never replaces that source.
 
 | Asset | Episode use | Build source |
 | --- | --- | --- |
@@ -11,4 +11,15 @@ The [V3.3 animatic](story-v3.3.md) is the accepted Gate 2 baseline ([decision](d
 | `yard_entry` | Teal gate and short fence. Named `GateHinge` and `PathCenter` controls. | [Builder](../../assets/environments/yard_entry.py) · Git blob `63edff790c9e55ebaf0164cea1855c0f5cb6a936` |
 | `yard_planter` | Clay planter with repeatable seeded foliage. | [Builder](../../assets/props/yard_planter.py) · Git blob `77fc8b191139b282da6547ff49ff13295e765d91` |
 
-[Task 010](tasks/task-010-model-yard-wall-and-stand.md) records the model review and exact source revisions. Recreate the current set with the [yard generator](build_yard_study.py). The boy and puppy use prototype geometry. [Task 020](tasks/task-020-model-the-backyard.md) records the environment extension.
+[Task 010](tasks/task-010-model-yard-wall-and-stand.md) records the model review and exact source revisions. Recreate the current set with the [yard generator](build_yard_study.py). The boy and puppy have separate [working prototype rigs and rights notes](decisions.md#character-prototypes--visual-review-and-handoff). [Task 020](tasks/task-020-model-the-backyard.md) records the environment extension.
+
+## Current reuse and review boundaries
+
+| Unit | Pinned evidence | Status for G1 v4 |
+| --- | --- | --- |
+| V3.3 animatic, timing and dialogue | Exact cut and checksum in the [G2 record](decisions.md#g2--animatic-v33); source merge [PR #3](https://github.com/RrR2010/pipole/pull/3) | Historical; revised story introduces new beats and lines |
+| Dusk set, projection surface, lamp and stand | Asset builders above | Reusable; verify fixed-light layout with ball and new paths |
+| Prototype models, rig and material references | [Character handoff](decisions.md#character-prototypes--visual-review-and-handoff); draft [PR #4](https://github.com/RrR2010/pipole/pull/4), `3dec5764ceb62f515225cfc59ac706d0ba6eb263` | Layout and motion tests; replacement and rights remain separate |
+| Production picture, takes, mix, refrain, captions, render packages | PR #4 and the [baseline audit](tasks/task-060-editorial-reopen.md) | Historical exact timing; paused for revised cut. Reuse suitable voices, short motifs, sound references and toolchain within existing rights and allowances |
+| Blender, Eevee and Godot validation | PR #4 plus private `Pipole_EP001_Projeto_Godot_4_7_2.zip` and earlier opening/comparison tests | Technical evidence; no toolchain switch required |
+| Revised screenplay and acceptance evidence | [G1 v4](story-g1-v4.md) and [task-060 review](tasks/task-060-editorial-reopen.md) | Awaiting Richard; no revised animatic or final cut approved |
