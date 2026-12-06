@@ -1,6 +1,16 @@
 # EP-001 decisions
 
+## G1 reopened · Editorial revision
+
+- Owner: Richard. Authorized on 2026-12-06 (São Paulo) by the [story-first studio commission](../../production/decisions/004-story-first-editorial-direction.md).
+- Current gate: revised [G1 v4 proposal](story-g1-v4.md) awaiting Richard. The V3.3 G2 approval below remains valid evidence for that historical revision. It does not advance the new story to G2.
+- Pause V3.3-specific finishing: inherited shot timing and performance retarget, dialogue/take selection, lip sync, long refrain, production mix/captions, lighting/export queues and final cut. Draft [PR #4](https://github.com/RrR2010/pipole/pull/4) at `3dec5764ceb62f515225cfc59ac706d0ba6eb263` is a historical picture/sound and toolchain reference for this commission. The new cut requires new G2 and G3 decisions.
+- Reuse accepted location/assets, prototype performance evidence and build/render tests as appropriate. The release model and rights dependency below still applies. Retain private renders, mixes and Godot exports with their original versions.
+- Receiver: Richard for G1; the Business Director re-commissions only the affected units after the relevant approval.
+
 ## G2 · Animatic V3.3
+
+Historical approval preserved for V3.3. See the reopening decision above for the active gate.
 
 - Decision owner: Richard. Approved 2026-12-05; authorized integrating the reviewed version into the repository.
 - Exact reviewed cut: `Pipole_EP001_O_Cachorro_Gigante_V3_3.mp4`, 89.5 seconds; SHA-256: 8b188bccebce4f625303e49938b8304bd7bcde78c7192cf08e8bd4ced28666be.
