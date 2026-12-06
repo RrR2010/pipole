@@ -46,15 +46,16 @@ Use the fields below as copyable Markdown structures. One record may serve sever
 ### Episode or prototype brief
 
 - ID, responsible director, and current revision
-- Audience, what the child should notice, and what the scene tests
+- Audience and intended experience, logline, wants or expectations, progression and payoff; include a learning objective only when used
 - Scope, intended duration, relevant series references, and dependencies
-- Reviewable deliverables and criteria, budget and tools, review owner, and review date
+- PT-BR lines, proposed music or silence, meaningful alternatives and evidence-based criticism; feasibility, reuse, risks and review owner
 
 ### Scene brief
 
 - Episode and scene IDs, owner, input revisions, and narrative beat
-- Shot IDs and purpose, visible action and props, staging, and intended durations
-- Line IDs and verbatim text, cue IDs, audience response pause, and dependencies between picture and audio
+- Shot IDs and purpose, visible action, props, staging, and intended durations
+- For pivotal beats: character intention or belief, emotional transition, what the audience discovers and sees first, gaze/acting emphasis, and related timing. A sentence per beat is sufficient.
+- Line IDs and verbatim text, cue IDs, response pause when relevant, and dependencies between picture and audio
 - Preview criteria and acceptance conditions, including dependencies that can be deferred to later passes
 
 ### Reference board (internal visual handoff)
@@ -68,6 +69,7 @@ Use the fields below as copyable Markdown structures. One record may serve sever
 
 - Episode ID, gate ID (G1, G2, or G3), manifest/package revision, date, and exact artifact links. Include one viewing link or primary artifact and a short recommendation.
 - What changed, what the gate is testing, director/quality verdicts, known exceptions or placeholders, and any scope, timing, rights or cost impact Richard must decide.
+- At G1, summarize how review changed the story and why the approach is feasible. At G2, record uninterrupted viewing, scratch sound and any dialogue-muted check, with creative notes distinct from frame checks.
 - Richard's verdict: approved, revise, or stop. Record it against the reviewed revision in the episode decision record; list the work unblocked or the specific paths affected by revision. Pending feedback does not authorize passing the gate.
 - For G3, record the approved cut, audio and caption versions. Record release separately in the same package if Richard explicitly authorizes it, including destination. If not, mark release not authorized.
 

@@ -1,12 +1,12 @@
 # Pipolê
 
-Pipolê is an educational 3D animated channel in Brazilian Portuguese for preschool children up to about five or six years old. Its short stories make familiar things worth a second look through curiosity, playful humor, repetition, and brief musical moments.
+Pipolê is an entertainment-first 3D animated series in Brazilian Portuguese for preschool children, primarily ages three to six. A playful child and an expressive cartoon puppy find adventures, misunderstandings, music and humor in familiar things. **Story First, Learning Through Play** is the editorial promise.
 
 ## The episode
 
-A child and a puppy make up the recurring duo. They play together. The child can speak and the puppy expresses itself with body language and natural canine sounds. One notices something interesting, and they make a guess, try something, and discover what happens. Either character can lead the discovery. They occasionally invite the child to guess, point, count, or say a word, then give the child a moment to respond. The amount and timing of participation can be refined episode by episode.
+Either character can start a story, make a mistake or solve a problem. Pipolê speaks as a child; the puppy uses movement, gaze, posture and canine sounds. Learning can emerge naturally from a discovery, and a story can also exist just to delight. Music and viewer participation are available when they serve the moment.
 
-Episodes run about 1 to 2½ minutes. Each episode focuses on one idea the child can see or hear in the story, such as an everyday phenomenon, a word, a number, or a color. A short sung phrase can reinforce the discovery when it fits the scene.
+Roughly 60–90 seconds is a useful starting point for a short. Longer episodes are welcome when the story earns the time. The [editorial guide](docs/series/editorial-guide.md) defines the method and the [character bible](docs/series/character-bible.md) records behavior and canon.
 
 ## The series
 

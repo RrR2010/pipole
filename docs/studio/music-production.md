@@ -1,6 +1,6 @@
 # Music production
 
-The music director owns Pipolê's musical identity and approves every production cue. Start with an original, editable motif for short instrumental cues. Use it to test a musical punctuation, a discovery accent, and a version that leaves room for dialogue. A song with lyrics and sung performance is a distinct creative commission.
+The music director owns Pipolê's musical identity and approves every production cue. Choose silence, a motif, a refrain or a song according to the beat. For short instrumental cues, start with an original, editable motif. Use it to test a musical punctuation, a discovery accent, and a version that leaves room for dialogue. A song with lyrics and sung performance is a distinct creative commission.
 
 ## Tool choices
 
