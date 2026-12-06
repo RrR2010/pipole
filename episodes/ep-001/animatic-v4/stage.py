@@ -120,8 +120,8 @@ for f in range(1,S.frame_end+1):
    f0=foot(t,p,i*.28,j*.35,(0 if i==j else .50)+(.10 if j==1 else 0),.62,speed,a_d)
    swing=wave if (i,j)==(-1,-1) else 0
    z=.52+f0.z+(.30*swing if swing else 0)
-   key(O[f'Puppy · leg {i} {j}'],'location',(f0.x,f0.y-.19*swing,z),f)
-   key(O[f'Puppy · leg {i} {j}'],'rotation_euler',(-1.05*swing,.15*swing,0),f)
+   key(O[f'Puppy · leg {i} {j}'],'location',(f0.x-.15*swing,f0.y-.19*swing,z),f)
+   key(O[f'Puppy · leg {i} {j}'],'rotation_euler',(-1.05*swing,.62*swing,0),f)
  joy=.22+.40*eager+.65*callback+.35*pulse(t,65.6,68.02,.5)
  key(wag,'rotation_euler',(.36*recoil,0,joy*math.sin(t*10)*(1-.75*recoil)),f)
  ask=pulse(t,7.1,11.3,.55)
