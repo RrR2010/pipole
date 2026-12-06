@@ -1,6 +1,6 @@
 # EP-001 · G1 v4 · O gigante e a bolinha
 
-**Status:** recommended story for Richard's G1 review. **Duration:** approximately 68 seconds; allow 65–75 seconds in blocking. **Setting:** the existing backyard at dusk. **Package:** EP-001 G1 v4. See the [reopening decision](decisions.md#g1-reopened--editorial-revision), [manifest](manifest.md), and [internal review handoff](tasks/task-060-editorial-reopen.md).
+**Status:** approved by Richard at G1 on 2026-12-06 (São Paulo). **Duration:** approximately 68 seconds; allow 65–75 seconds in blocking. **Setting:** the existing backyard at dusk. **Package:** EP-001 G1 v4. See the [reopening decision](decisions.md#g1-reopened--editorial-revision), [manifest](manifest.md), and [internal review handoff](tasks/task-060-editorial-reopen.md).
 
 ## Recommendation
 
@@ -31,4 +31,4 @@ Timing is a proposal for G1. Lines are intentionally short and use identifiers d
 - Reuse the yard, projection wall, fixed flashlight, staging references, models and rigs as proxies, locomotion, gaze, recoil and paw gesture starting points, and safe audio motifs. Add one matte ball and a simple keyed roll/stop/nudge. Use framing or a cut to imply nose contact if a direct contact test fails. No added location or complex grip is required.
 - First test: in a rough wide, can the viewer see ball → brake, paw → mirror, and approach → shrink without dialogue? Keep the ball distinguishable beside the silhouette, with warm fill and a gentle startle. Check at mobile size. Test the bow and braking callback for readability. If the bow repeat delays the ending, shorten its hold rather than adding explanation.
 - Planning range after G1: **5–9 operator hours** for G2 blocking, scratch audio and one cut. Indicative after approved G2: **8–16 additional operator hours** for performance, picture, audio and editing refinement, plus render elapsed time. These are planning bands, not measured elapsed time or Richard's review time. Replacement models and rights clearance are separate dependencies and excluded. See the [character handoff](decisions.md#character-prototypes--visual-review-and-handoff).
-- **Decision requested:** approve or revise this premise and screenplay at G1, including the silent visual discovery and ending through play. No new series canon decision is needed. This proposal does not authorize purchases, G2 production before approval, spending, or release.
+- **Decision:** Richard approved this premise and screenplay and commissioned the V4 animatic. Advance to G2 review only; no final production, spending, technical migration, or release is authorized.
