@@ -1,6 +1,6 @@
 # EP-001 · Production manifest
 
-Current package: [G1 v4 story proposal](story-g1-v4.md), pending owner approval after [reopening](decisions.md#g1-reopened--editorial-revision). The [V3.3 animatic](story-v3.3.md) remains the historical accepted Gate 2 baseline ([decision](decisions.md#g2--animatic-v33)). The [rebuild guide](animatic/README.md) regenerates its editable scene, guide sound, and captions. The V2 cut and V3 script remain historical staging references. The approved dusk [yard study](yard-design.md) remains the source of the physical projection setup; the separate daytime walkthrough never replaces that source.
+Current package: [G1 v4 story](story-g1-v4.md), approved by Richard after [reopening](decisions.md#g1-reopened--editorial-revision). The [V3.3 animatic](story-v3.3.md) remains the historical accepted Gate 2 baseline ([decision](decisions.md#g2--animatic-v33)). The [rebuild guide](animatic/README.md) regenerates its editable scene, guide sound, and captions. The V2 cut and V3 script remain historical staging references. The approved dusk [yard study](yard-design.md) remains the source of the physical projection setup; the separate daytime walkthrough never replaces that source.
 
 | Asset | Episode use | Build source |
 | --- | --- | --- |
@@ -22,4 +22,9 @@ Current package: [G1 v4 story proposal](story-g1-v4.md), pending owner approval 
 | Prototype models, rig and material references | [Character handoff](decisions.md#character-prototypes--visual-review-and-handoff); draft [PR #4](https://github.com/RrR2010/pipole/pull/4), `3dec5764ceb62f515225cfc59ac706d0ba6eb263` | Layout and motion tests; replacement and rights remain separate |
 | Production picture, takes, mix, refrain, captions, render packages | PR #4 and the [baseline audit](tasks/task-060-editorial-reopen.md) | Historical exact timing; paused for revised cut. Reuse suitable voices, short motifs, sound references and toolchain within existing rights and allowances |
 | Blender, Eevee and Godot validation | PR #4 plus private `Pipole_EP001_Projeto_Godot_4_7_2.zip` and earlier opening/comparison tests | Technical evidence; no toolchain switch required |
-| Revised screenplay and acceptance evidence | [G1 v4](story-g1-v4.md) and [task-060 review](tasks/task-060-editorial-reopen.md) | Awaiting Richard; no revised animatic or final cut approved |
+| Revised screenplay and acceptance evidence | [G1 v4](story-g1-v4.md) and [task-060 review](tasks/task-060-editorial-reopen.md) | G1 accepted; [V4 animatic](animatic-v4/README.md) delivered for G2 review, not approved |
+
+
+### V4 G2 review export
+
+Private review: `Pipole_EP001_V4_O_Gigante_e_a_Bolinha.mp4`; 68.000 s, H.264 at 24 fps from 6 fps blocking, AAC scratch mix. SHA-256: `bdc539d785da54f7751d73346e8e431aeb8363818b51a66c178ab34535eba625`. Blender 5.2 smoke checks and full picture/audio decode passed. This is intentionally a proxy cut, awaiting Richard's G2 decision.
