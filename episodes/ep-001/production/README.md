@@ -70,3 +70,20 @@ python episodes/ep-001/production/render_with_audio.py /path/to/Pipole_EP001_Pro
 ```
 
 Pass `--blender` or `--ffmpeg` with absolute executable paths if they are unavailable on PATH. The script renders the scene at 1920 × 1080 and 24 fps, mixes the packed tracks into stereo `mix.wav`, and encodes `Pipole_EP001_FHD.mp4`. Rerun the same command to resume the PNG sequence. Use a new output directory when changing the source scene or sample count.
+
+The shared scene defaults to Cycles on the CPU. Use `--test-frame 151` to time and inspect the flashlight close-up in Full HD before committing to the full render. Try `--samples 4` for a fast denoised test and check fine shading before selecting a sample count for the episode. The tool prints the device and elapsed time. A test frame does not replace any frame in the episode sequence.
+
+Use `--device OPTIX` for a compatible NVIDIA RTX card, `CUDA` for a compatible NVIDIA card, `HIP` for a compatible AMD card, `ONEAPI` for a compatible Intel card, or `METAL` for a compatible Mac. Blender checks the requested device before rendering. Changing samples or explicitly selecting a different device requires a fresh output folder to avoid mixing renders. Set `--test-frame` first and remove it when ready to render the entire episode.
+
+For the faster Eevee pass, use the separately shared `Pipole_EP001_Ceu_Estrelado.blend`. It includes the packed sound tracks and a procedural night sky. Test a comparison shot and then render the episode with the same settings:
+
+```bash
+python episodes/ep-001/production/render_with_audio.py /path/to/Pipole_EP001_Ceu_Estrelado.blend --engine eevee --samples 16 --output build/ep001_eevee --test-frame 961
+python episodes/ep-001/production/render_with_audio.py /path/to/Pipole_EP001_Ceu_Estrelado.blend --engine eevee --samples 16 --output build/ep001_eevee
+```
+
+Rebuild the star sky in a separate scene file if needed:
+
+```bash
+blender -b /path/to/Pipole_EP001_Prova_de_Audio.blend --disable-autoexec --python-exit-code 1 -P episodes/ep-001/production/add_star_sky.py -- /path/to/Pipole_EP001_Ceu_Estrelado.blend
+```
