@@ -2,6 +2,10 @@
 
 Status: pilot proposal derived from the [channel vision](../README.md). The [studio operating model](studio/operating-model.md) governs how the pilot is commissioned and delivered. The first commission is a one-scene prototype. Use its review to decide whether and how to produce the full pilot.
 
+## Current series direction
+
+For new commissions, follow the [musical story standard](studio/music-production.md#musical-stories). This pilot plan retains the original one-scene scope and criteria for previously pinned work, including EP-001. A new musical proof can reuse the backyard and the current prototype cast without requiring the shadow theme or revising an accepted episode. Test the song first, with one understandable action chain and a refrain a child can repeat.
+
 ## General direction
 
 The first pilot tests whether the recurring duo can make one everyday discovery entertaining and understandable in roughly 75 seconds. Start with one setting and a small set of props. The episode should work as a story with a clear setup, a playful guess, a visible result, and a short ending. It should also show which assets and production steps can be reused. The two-to-three-hour weekly budget applies to ongoing human work once the workflow is established. Track pilot setup time separately.
@@ -26,7 +30,7 @@ Follow the [series visual guide](studio/visual-guide.md): build vivid color thro
 ## Audio direction
 
 - Define distinct ways for the child character and puppy to express themselves. Keep spoken lines clear, and leave room for the viewer's occasional response.
-- Use sound effects to draw attention to observable events. Use a short sung phrase where it makes the discovery easier to remember.
+- Use sound effects to draw attention to observable events. For new musical stories, use the song to tell the story; the short sung phrase remains an option only in previously approved formats.
 - Deliver a timed read, a voice brief for each character, and a cue sheet for dialogue, silence, effects, and any music. Review intelligibility with dialogue, music, and effects together.
 
 ## Agent-assisted production direction
