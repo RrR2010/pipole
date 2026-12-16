@@ -14,10 +14,10 @@ Write an original story a preschooler can follow through actions and the sung wo
 
 **First candidate, uncommissioned: “Quá, Quá, Cadê?”** Pipolê and his puppy look for a yellow toy duck in the backyard. They check a pot and under the bench. A squeak answers the chorus from inside a boot; the puppy tips it over, the duck rolls out, and they end by playing along with the toy. A change in the last refrain resolves the question. Test the short hook before investing in a full arrangement, new assets or animation:
 
-> Quá, quá! Cadê?
-> Quá, quá! Vou achar!
-> Quá, quá! Ouvi!
-> Faz de novo pra eu achar!
+> Quá, quá! Cadê?  
+> Quá, quá! Não tá lá!  
+> Quá, quá! Ouvi!  
+> Quem faz quá, quá, quá?
 
 Final response: change “Cadê?” to “Achei!” and let the duck answer on the same beat. This is an original lyric sketch, not yet an approved melody or episode.
 
