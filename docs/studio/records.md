@@ -57,6 +57,10 @@ Use the fields below as copyable Markdown structures. One record may serve sever
 - Line IDs and verbatim text, cue IDs, audience response pause, and dependencies between picture and audio
 - Preview criteria and acceptance conditions, including dependencies that can be deferred to later passes
 
+### Audio-first sequence record
+
+Use the existing episode audio/edit folders for the [beat-map contract](audio-first-production.md#minimal-beat-map-contract). Bind the line/take revisions and timing map to the cut. Keep narration, music/ambience, effects and mixed audio recoverable as separate revisions. Record the generation allowance and usage, and state whether the audio is scratch or locked. A picture-only pass cites the locked assets instead of generating them again.
+
 ### Reference board (internal visual handoff)
 
 - Board ID and revision, location and shot IDs, owner/reviewer, and the pinned script and visual references
