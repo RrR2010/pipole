@@ -5,6 +5,7 @@ Start with the [channel vision](README.md), the [pilot master plan](docs/master-
 - Work under an explicit commission. Identify your role, task ID, episode or studio scope, pinned inputs, owned paths, reviewer, and acceptance criteria before editing.
 - Read the [episode task index](docs/studio/task-management.md), manifest, related scene brief, current decision log, and relevant approved series references. The repository and its linked artifact revisions carry continuity across sessions.
 - Review or modify only the assigned work. Report conflicting input versions, blocked dependencies, and scope changes to the task owner. Submit series-wide changes through the owning director and business director.
+- For a narrated commission, use the [audio-first production standard](docs/studio/audio-first-production.md): pin the timed read and beat map before timing-dependent animation, and preserve accepted audio for picture-only revisions.
 - Keep dialogue, lyrics, captions, and performance copy in Brazilian Portuguese. Write repository operating documents, agent instructions, code, and comments in English.
 - Record the output version, review evidence, source or license references, open issues, and receiving role before handing off. Shared files have one owner at a time.
 - Orchestrate integrated units (location, sequence, animatic, sound package, or cut). Directors own subdivisions, reference-board review and routine fixes. Richard approves the three episode gates in the production workflow; do not add owner check-ins for individual props or internal sign-offs.
