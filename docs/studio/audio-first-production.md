@@ -1,6 +1,6 @@
 # Audio-first production
 
-Applies to new narrated Pipolê commissions, including short experiments. It does not replace the series promise, reopen an accepted animatic, or commission a new episode. For a musical brief, pin the sung take and musical beat grid before timing the parts that depend on them. The puppy still reacts through movement and canine sounds; a narrator can describe what the puppy thinks without making it speak.
+For new Pipolê episodes, start with [musical stories](music-production.md#musical-stories): the song tells the story and supplies the timing. This guide retains the narrated experiment as reference for audio-led editing, including its reusable timing and sound checks. Fast spoken hooks, constant narration, the pilot voice, and adult explainer pacing are deliberately parked for a possible separate project. Do not bring them into the Pipolê commissioning defaults. Neither guide reopens an accepted animatic or commissions a new episode.
 
 ## What the pilot established
 
